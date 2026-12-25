@@ -3,6 +3,7 @@
 
 #pragma once
 
+#include <functional>
 #include <vector>
 
 #include <QImage>
@@ -110,6 +111,7 @@ protected:
     void resizeEvent(QResizeEvent* event) override;
 
 private:
+    void RetranslateUI();
     void UpdateChrome();
     void UpdateFormFactor();
     void LayoutBigPictureOverlays();
@@ -152,6 +154,7 @@ private:
     QAction* pin_menu;
     QAction* bp_exit_separator = nullptr;
     QAction* bp_exit_action = nullptr;
+    std::vector<std::function<void()>> retranslate_callbacks;
     bool library_available = false;
     int library_count = 0;
     bool showing_game = false;
