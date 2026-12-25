@@ -196,6 +196,10 @@ public:
 
     bool DropAction(QDropEvent* event);
     void AcceptDropEvent(QDropEvent* event);
+    /// Whether nothing (a boot, a dialog, closing) is in the way of OpenFile.
+    [[nodiscard]] bool CanOpenFile() const;
+    /// Boots a game, or loads an amiibo while one runs, from a dropped or opened file.
+    void OpenFile(const QString& filename);
 
     std::filesystem::path GetShortcutPath(QtCommon::Game::ShortcutTarget target);
 
@@ -442,6 +446,8 @@ private slots:
     void MaybeReportCrashes();
     void MaybeShowStartupGetStarted();
     void MaybeShowStartupWhatsNew();
+    /// The news about fixes comes after the start and What's New, and not in a game.
+    bool MayShowFixedReports() const;
     void OnWhatsNew();
     void OnAbout();
     void OnEdenDependencies();
@@ -581,7 +587,7 @@ private:
     void OpenURL(const QUrl& url);
     void LoadTranslation();
     void OpenPerGameConfiguration(u64 title_id, const std::string& file_name);
-    void OpenGlobalConfiguration(bool profiles, bool get_started = false);
+    void OpenGlobalConfiguration(bool profiles, bool get_started = false, bool bug_reports = false);
     bool OpenModStore(QWidget* parent, u64 initial_title_id, const std::string& file_name,
                       QSet<QString>& store_toggled);
     bool CheckFirmwarePresence();
