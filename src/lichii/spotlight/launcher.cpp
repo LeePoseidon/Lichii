@@ -1476,6 +1476,9 @@ void Launcher::RetranslateUI() {
     if (bp_search_input != nullptr) {
         bp_search_input->setPlaceholderText(tr("Search games…"));
     }
+    if (no_games != nullptr) {
+        no_games->setText(Hero::tr("No games found"));
+    }
     for (const auto& cb : retranslate_callbacks) {
         cb();
     }
