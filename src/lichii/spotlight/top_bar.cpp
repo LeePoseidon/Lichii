@@ -942,6 +942,11 @@ void TopBar::SetFormFactor(BigPictureFormFactor factor, qreal next_scale) {
     compact_row->setContentsMargins(side, 0, right_side, tablet ? 4 : 8);
     compact_row->setSpacing(gap);
 
+    if (form_factor == BigPictureFormFactor::Desktop && desktop_widths_dirty) {
+        UpdateDesktopWidthHints();
+        updateGeometry();
+    }
+
     UpdateResponsiveLayout(width());
 }
 
@@ -1069,6 +1074,24 @@ void TopBar::UpdateResponsiveLayout(int width) {
     }
 }
 
+void TopBar::UpdateDesktopWidthHints() {
+    row->invalidate();
+    const int multiplayer_width = multiplayer_button != nullptr
+                                      ? multiplayer_button->sizeHint().width() + row->spacing()
+                                      : 0;
+    const int filters_width =
+        platforms->sizeHint().width() + multiplayer_width + search_field->minimumWidth();
+    if (!compact) {
+        wide_minimum = row->minimumSize().width();
+    } else {
+        wide_minimum = row->minimumSize().width() + filters_width + 2 * row->spacing();
+    }
+    compact_minimum = std::max(wide_minimum - filters_width - 2 * row->spacing(),
+                               filters_width + row->spacing() + row->contentsMargins().left() +
+                                   row->contentsMargins().right());
+    desktop_widths_dirty = false;
+}
+
 void TopBar::RetranslateUI() {
     const bool phone = form_factor == BigPictureFormFactor::Phone;
     if (wordmark != nullptr) {
@@ -1102,20 +1125,9 @@ void TopBar::RetranslateUI() {
         phone_search->setAccessibleName(tr("Search games"));
     }
     if (form_factor == BigPictureFormFactor::Desktop) {
-        row->invalidate();
-        const int multiplayer_width = multiplayer_button != nullptr
-                                          ? multiplayer_button->sizeHint().width() + row->spacing()
-                                          : 0;
-        const int filters_width =
-            platforms->sizeHint().width() + multiplayer_width + search_field->minimumWidth();
-        if (!compact) {
-            wide_minimum = row->minimumSize().width();
-        } else {
-            wide_minimum = row->minimumSize().width() + filters_width + 2 * row->spacing();
-        }
-        compact_minimum = std::max(wide_minimum - filters_width - 2 * row->spacing(),
-                                   filters_width + row->spacing() + row->contentsMargins().left() +
-                                       row->contentsMargins().right());
+        UpdateDesktopWidthHints();
+    } else {
+        desktop_widths_dirty = true;
     }
     UpdateResponsiveLayout(width());
     updateGeometry();

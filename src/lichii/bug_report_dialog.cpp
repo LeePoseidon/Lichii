@@ -730,9 +730,9 @@ void BugReportCard::RetranslateUI() {
     open_folder->setText(tr("Open folder"));
     view->setText(tr("View report"));
     report->setText(tr("Report a Bug"));
-    cancel->setText(tr("Cancel"));
+    cancel->setText(kind == Kind::Reporting ? tr("Don’t send") : tr("Cancel"));
     still_happens->setText(tr("Still happens"));
-    see_reports->setText(tr("See report"));
+    see_reports->setText(fixes ? tr("See reports") : tr("See report"));
     ok->setText(tr("OK"));
     settings->setText(AutomaticReportsNotice::SettingsLabel());
     if (isVisible()) {

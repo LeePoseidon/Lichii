@@ -5144,6 +5144,18 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>Select game folder</source>
         <translation>选择游戏文件夹</translation>
     </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作响应可能略显迟缓</translation>
+    </message>
+    <message>
+        <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
+        <translation>除非已加入联机房间，否则向游戏报告为离线状态</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -5528,6 +5540,18 @@ Would you like to delete the old save data?</source>
         <source> Hz</source>
         <comment>Frame rate limit (e.g. 120 Hz)</comment>
         <translation> Hz</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling (LSFG 3.1)</source>
+        <translation>Lossless Scaling（LSFG 3.1）</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan. Import Lossless.dll once to share it with LSFG 4.0.</source>
+        <translation>需要 Vulkan。导入一次 Lossless.dll 即可与 LSFG 4.0 共用。</translation>
+    </message>
+    <message>
+        <source>Requires Vulkan and SDR. Uses the same Lossless.dll as LSFG 3.1. Choose a fixed 2×, 3× or 4× multiplier. Target frame rate uses up to 2×. If unavailable, Lichii uses Optical Flow.</source>
+        <translation>需要 Vulkan 和 SDR，与 LSFG 3.1 共用同一个 Lossless.dll。可选择固定 2×、3× 或 4× 倍率；目标帧率模式最高使用 2×。不可用时，Lichii 将回退使用光流补帧。</translation>
     </message>
 </context>
 <context>
@@ -6162,6 +6186,10 @@ Would you like to delete the old save data?</source>
         <source>Use left Joy-Con 2 for mouse mode</source>
         <translation>使用左侧 Joy-Con 2 作为鼠标模式</translation>
     </message>
+    <message>
+        <source>A single Joy-Con 2 always uses its own side. For a pair, restart the game after changing hands. Hold middle-click to place and move the other Joy-Con 2 while the first stays down.</source>
+        <translation>单个 Joy-Con 2 始终对应其自身一侧。使用一对时，切换左右手后需重启游戏。按住鼠标中键可在保持第一个 Joy-Con 2 放下的同时放置并移动另一个 Joy-Con 2。</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureInputPerGame</name>
@@ -6733,6 +6761,14 @@ To invert the axes, first move your joystick vertically, and then horizontally.<
     <message>
         <source>Right-click a binding for its options. Prefixes: $ turbo, ~ toggle, ! inverted button, - inverted axis.</source>
         <translation>右键点击绑定项可查看选项。前缀说明：$ 连发，~ 切换，! 反转按键，- 反转摇杆轴。</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
     </message>
 </context>
 <context>
@@ -7403,6 +7439,14 @@ Current values are %1% and %2% respectively.</source>
         <source>Other host names don&apos;t resolve, and games can reach only this PC and the server address. Games get an id token Lichii makes for the current user. Multiplayer rooms are not affected.</source>
         <translation>其他主机名将不会被解析，游戏仅能访问本机和服务器地址。游戏会获取 Lichii 为当前用户生成的身份令牌。多人联机房间不受影响。</translation>
     </message>
+    <message>
+        <source>Blocks internet, LAN and local wireless access the next time a game starts. You can still join rooms in Lichii, but games can&apos;t use them.</source>
+        <translation>下次启动游戏时阻止互联网、局域网和本地无线访问。你仍可在 Lichii 中加入联机房间，但游戏无法使用这些网络连接。</translation>
+    </message>
+    <message>
+        <source>Block game network access</source>
+        <translation>阻止游戏访问网络</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGame</name>
@@ -7641,6 +7685,34 @@ Current values are %1% and %2% respectively.</source>
     <message>
         <source>Show the game&apos;s own icon again. Saved when you close Game Settings.</source>
         <translation>恢复显示游戏自带的原始图标。关闭游戏设置时保存。</translation>
+    </message>
+    <message>
+        <source>Save icon for this PC only (do not modify the game file)</source>
+        <translation>仅在此电脑保存图标（不修改游戏文件）</translation>
+    </message>
+    <message>
+        <source>Stores the custom icon in Lichii&apos;s artwork folder instead of rewriting the archive. Uses no extra disk space for the game file.</source>
+        <translation>将自定义图标保存在 Lichii 的封面文件夹中，而不是重写归档文件，不会占用额外的游戏文件磁盘空间。</translation>
+    </message>
+    <message>
+        <source>How this game looks in your library. Icons can go into the game file or stay on this PC.</source>
+        <translation>设置该游戏在游戏库中的显示方式。图标可以写入游戏文件，或仅保存在此电脑上。</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作响应可能略显迟缓</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NUP file is not changed.</source>
+        <translation>所选图标仅保存在此电脑上，不会修改 NUP 文件。</translation>
+    </message>
+    <message>
+        <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
+        <translation>所选图标仅保存在此电脑上，不会修改 NX 归档文件。</translation>
     </message>
 </context>
 <context>
@@ -8712,6 +8784,14 @@ Drag points to change position, or double-click table cells to edit values.</sou
         <source>Show Game Banner</source>
         <translation>显示游戏横幅</translation>
     </message>
+    <message>
+        <source>Flash the screen</source>
+        <translation>截图时闪烁屏幕</translation>
+    </message>
+    <message>
+        <source>Play a shutter sound</source>
+        <translation>播放快门音效</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureVibration</name>
@@ -9267,6 +9347,22 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
         <location filename="../../src/lichii/bootmanager.cpp" line="916"/>
         <source>This build doesn&apos;t have OpenGL support.</source>
         <translation>此版本不支持 OpenGL。</translation>
+    </message>
+    <message>
+        <source>Rendering is turned off.</source>
+        <translation>渲染已关闭。</translation>
+    </message>
+    <message>
+        <source>Not enough memory for this screenshot size.</source>
+        <translation>内存不足，无法保存此尺寸的截图。</translation>
+    </message>
+    <message>
+        <source>Could not capture the frame. Try a smaller screenshot size.</source>
+        <translation>无法捕获画面。请尝试更小的截图尺寸。</translation>
+    </message>
+    <message>
+        <source>Another screenshot is in progress.</source>
+        <translation>另一张截图正在处理中。</translation>
     </message>
 </context>
 <context>
@@ -13167,6 +13263,62 @@ NUP 文件未被修改。</translation>
         <source>FlyHigh</source>
         <translation>FlyHigh</translation>
     </message>
+    <message>
+        <source>Lossless Scaling models…</source>
+        <translation>Lossless Scaling 模型…</translation>
+    </message>
+    <message>
+        <source>Cannot read game</source>
+        <translation>无法读取游戏</translation>
+    </message>
+    <message>
+        <source>Check that the file or folder exists and that you have permission to read it.
+
+%1</source>
+        <translation>请检查文件或文件夹是否存在，以及是否具有读取权限。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Lichii could not start graphics</source>
+        <translation>Lichii 无法启动图形系统</translation>
+    </message>
+    <message>
+        <source>Game path too long</source>
+        <translation>游戏路径过长</translation>
+    </message>
+    <message>
+        <source>Shorten the game&apos;s file or folder name, or move it closer to the root of the drive.
+
+%1</source>
+        <translation>请缩短游戏的文件或文件夹名称，或将其移动到更靠近磁盘根目录的位置。
+
+%1</translation>
+    </message>
+    <message>
+        <source>Using Emulated GPU instead</source>
+        <translation>已改用模拟 GPU</translation>
+    </message>
+    <message>
+        <source>Graphics path: %1</source>
+        <translation>图形路径：%1</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 adds up to one frame per game frame to reach %1 FPS.</source>
+        <translation> LSFG 4.0 每帧游戏画面最多插入一帧，以达到 %1 FPS。</translation>
+    </message>
+    <message>
+        <source>This GPU lacks a Vulkan feature required by LSFG. Try Lichii Optical Flow Frame Generation.</source>
+        <translation>当前显卡缺少 LSFG 所需的 Vulkan 功能，请尝试使用 Lichii 光流帧生成。</translation>
+    </message>
+    <message>
+        <source>Check LSFG 3.1 in Graphics → Frame rate. Import Lossless.dll from your Steam copy of Lossless Scaling.</source>
+        <translation>请在“图形 → 帧率”中检查 LSFG 3.1，并从 Steam 版 Lossless Scaling 导入 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
+        <translation> LSFG 4.0 不可用。请检查“图形”中的 Lossless Scaling 配置、SDR 输出及日志。当前已改用 Lichii 光流补帧。</translation>
+    </message>
 </context>
 <context>
     <name>MigrationWorker</name>
@@ -13664,6 +13816,18 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>CPU</source>
         <translation>CPU</translation>
+    </message>
+    <message>
+        <source>Scale %1×</source>
+        <translation>缩放 %1×</translation>
+    </message>
+    <message>
+        <source>Window %1</source>
+        <translation>窗口 %1</translation>
+    </message>
+    <message>
+        <source>Game FPS · 1% low %1</source>
+        <translation>游戏帧率 · 1% 低帧 %1</translation>
     </message>
 </context>
 <context>
@@ -14283,6 +14447,38 @@ Close this window to decide on the next launch.</source>
         <location filename="../../src/qt_common/game_list/worker.cpp" line="-320"/>
         <source>%1 (update)</source>
         <translation>%1（更新）</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate graphics memory. Close other apps that use the GPU and check available system memory, then try again.</source>
+        <translation>Vulkan 无法分配显存。请关闭其他占用显卡的程序并检查可用系统内存后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan could not allocate system memory. Close other apps and check your paging file or swap space, then try again.</source>
+        <translation>Vulkan 无法分配系统内存。请关闭其他程序并检查页面文件或交换空间后重试。</translation>
+    </message>
+    <message>
+        <source>Lichii could not find a compatible Vulkan driver. Install the latest driver for your GPU.</source>
+        <translation>Lichii 未找到兼容的 Vulkan 驱动。请为您的显卡安装最新驱动程序。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan extension is unavailable. Update your graphics driver and try again.</source>
+        <translation>缺少必需的 Vulkan 扩展。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver or select another GPU in Graphics settings.</source>
+        <translation>缺少必需的 Vulkan 功能。请更新显卡驱动，或在图形设置中选择其他显卡。</translation>
+    </message>
+    <message>
+        <source>A required Vulkan feature is unavailable. Update your graphics driver and try again.</source>
+        <translation>缺少必需的 Vulkan 功能。请更新显卡驱动后重试。</translation>
+    </message>
+    <message>
+        <source>Vulkan found a different number of GPUs at launch. Restart Lichii to refresh the list in Graphics settings.</source>
+        <translation>启动时 Vulkan 检测到的显卡数量发生了变化。请重启 Lichii 以刷新图形设置中的显卡列表。</translation>
+    </message>
+    <message>
+        <source>For details, open File &gt; Open Lichii Folders &gt; Log Folder.</source>
+        <translation>要查看详情，请打开“文件 &gt; 打开 Lichii 文件夹 &gt; 日志文件夹”。</translation>
     </message>
 </context>
 <context>
@@ -15486,6 +15682,22 @@ This is recommended if you want to share data between emulators.</source>
         <location filename="../../src/lichii/applets/qt_controller.cpp" line="515"/>
         <source>Sega Genesis</source>
         <translation>世嘉创世纪</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2 (emulated)</source>
+        <translation>左 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2 (emulated)</source>
+        <translation>右 Joy-Con 2（模拟）</translation>
+    </message>
+    <message>
+        <source>Left Joy-Con 2</source>
+        <translation>左 Joy-Con 2</translation>
+    </message>
+    <message>
+        <source>Right Joy-Con 2</source>
+        <translation>右 Joy-Con 2</translation>
     </message>
 </context>
 <context>
@@ -17940,6 +18152,26 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>%1, %2 new</source>
         <translation>%1，%2 项新内容</translation>
     </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>NVN is experimental. Changes apply at the next Switch 2 game launch.</source>
+        <translation>NVN 为实验性功能，更改将在下次启动 Switch 2 游戏时生效。</translation>
+    </message>
+    <message>
+        <source>Smoother motion, but controls may feel slower</source>
+        <translation>画面更流畅，但操作响应可能略显迟缓</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1</source>
+        <translation>LSFG 3.1</translation>
+    </message>
+    <message>
+        <source>LSFG 4.0</source>
+        <translation>LSFG 4.0</translation>
+    </message>
 </context>
 <context>
     <name>ConsoleBadge</name>
@@ -18375,6 +18607,14 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>· leave fullscreen</source>
         <translation>· 退出全屏</translation>
     </message>
+    <message>
+        <source>Screenshot not saved: %1</source>
+        <translation>截图未保存：%1</translation>
+    </message>
+    <message>
+        <source>Screenshot saved</source>
+        <translation>截图已保存</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::GetStarted</name>
@@ -18660,6 +18900,34 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Show the bar</source>
         <translation>显示状态栏</translation>
     </message>
+    <message>
+        <source>Console mode: %1</source>
+        <translation>主机模式：%1</translation>
+    </message>
+    <message>
+        <source>Click to switch between Docked and Handheld</source>
+        <translation>点击在底座模式与掌机模式之间切换</translation>
+    </message>
+    <message>
+        <source>%1 · %2 · %3</source>
+        <translation>%1 · %2 · %3</translation>
+    </message>
+    <message>
+        <source>Click to limit the FPS again</source>
+        <translation>点击重新限制帧率</translation>
+    </message>
+    <message>
+        <source>Click to unlock the FPS</source>
+        <translation>点击解锁帧率</translation>
+    </message>
+    <message>
+        <source>FPS unlocked</source>
+        <translation>帧率已解锁</translation>
+    </message>
+    <message>
+        <source>FPS limited</source>
+        <translation>帧率已限制</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::InGameMenu</name>
@@ -18854,6 +19122,14 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>Resolution · Scaling filter</source>
         <translation>分辨率 · 缩放滤镜</translation>
+    </message>
+    <message>
+        <source>Graphics path</source>
+        <translation>图形路径</translation>
+    </message>
+    <message>
+        <source>Change before launch</source>
+        <translation>需在启动前更改</translation>
     </message>
 </context>
 <context>
@@ -19264,6 +19540,290 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>OK</source>
         <translation>确定</translation>
+    </message>
+    <message>
+        <source>Don’t send</source>
+        <translation>不发送</translation>
+    </message>
+    <message>
+        <source>See reports</source>
+        <translation>查看报告</translation>
+    </message>
+</context>
+<context>
+    <name>AutomaticReportView</name>
+    <message>
+        <source>Memory request failed</source>
+        <translation>内存请求失败</translation>
+    </message>
+    <message>
+        <source>PC memory request failed</source>
+        <translation>系统内存请求失败</translation>
+    </message>
+    <message>
+        <source>Graphics memory request failed</source>
+        <translation>显存请求失败</translation>
+    </message>
+    <message>
+        <source>Lichii timed out waiting for graphics query results</source>
+        <translation>Lichii 等待图形查询结果超时</translation>
+    </message>
+</context>
+<context>
+    <name>Lsfg4Panel</name>
+    <message>
+        <source>On GPUs without FP16, LSFG 3.1 with this file needs Vulkan 1.2 or both shader float controls and SPIR-V 1.4.</source>
+        <translation>在不支持 FP16 的显卡上，使用此文件运行 LSFG 3.1 需要 Vulkan 1.2，或同时支持着色器浮点控制与 SPIR-V 1.4。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 with this file needs Vulkan 1.2 or both shader float controls and SPIR-V 1.4.</source>
+        <translation>使用此文件运行 LSFG 3.1 需要 Vulkan 1.2，或同时支持着色器浮点控制与 SPIR-V 1.4。</translation>
+    </message>
+    <message>
+        <source>Lossless Scaling</source>
+        <translation>Lossless Scaling</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll once. All games share this file.</source>
+        <translation>只需导入一次 Lossless.dll，所有游戏共用此文件。</translation>
+    </message>
+    <message>
+        <source>Import from Steam</source>
+        <translation>从 Steam 导入</translation>
+    </message>
+    <message>
+        <source>Browse…</source>
+        <translation>浏览…</translation>
+    </message>
+    <message>
+        <source>Import Lossless.dll</source>
+        <translation>导入 Lossless.dll</translation>
+    </message>
+    <message>
+        <source>DLL files (*.dll *.DLL);;All files (*)</source>
+        <translation>DLL 文件 (*.dll *.DLL);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Stop emulation before changing the model.</source>
+        <translation>更换模型前请先停止模拟。</translation>
+    </message>
+    <message>
+        <source>Select Vulkan to use Lossless Scaling.</source>
+        <translation>请选择 Vulkan 后端以使用 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Turn HDR off to use LSFG 4.0.</source>
+        <translation>请关闭 HDR 以使用 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Auto HDR can enable HDR output. Turn HDR off to ensure SDR.</source>
+        <translation>自动 HDR 可能会启用 HDR 输出。请关闭 HDR 以确保处于 SDR 模式。</translation>
+    </message>
+    <message>
+        <source>Another import is in progress. This panel refreshes automatically. If it stays locked, remove Lossless.dll.lock from the model folder only after confirming no import is active on any computer.</source>
+        <translation>另一个导入任务正在进行中，此面板将自动刷新。如果一直保持锁定，请在确认没有任何设备正在导入后，从模型文件夹中删除 Lossless.dll.lock。</translation>
+    </message>
+    <message>
+        <source>Checking the installed model and Steam libraries…</source>
+        <translation>正在检查已安装的模型和 Steam 库…</translation>
+    </message>
+    <message>
+        <source>Scan Steam again</source>
+        <translation>重新扫描 Steam</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 detected. This file requires a GPU with FP16 support.</source>
+        <translation>已检测到 LSFG 3.1。此文件需要支持 FP16 的显卡。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected.</source>
+        <translation>已检测到 LSFG 3.1 和 4.0。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 detected.</source>
+        <translation>仅检测到 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 and 4.0 detected. No further import needed.</source>
+        <translation>已检测到 LSFG 3.1 和 4.0，无需再次导入。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 detected.</source>
+        <translation>仅检测到 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>The Steam file requires a GPU with FP16 support for LSFG 3.1.</source>
+        <translation>该 Steam 文件运行 LSFG 3.1 需要支持 FP16 的显卡。</translation>
+    </message>
+    <message>
+        <source>Found LSFG 3.1 and 4.0 in Steam. Import once to use either model.</source>
+        <translation>在 Steam 中找到了 LSFG 3.1 和 4.0。导入一次即可使用这两个模型。</translation>
+    </message>
+    <message>
+        <source>Found Lossless.dll in Steam for the selected model.</source>
+        <translation>在 Steam 中找到了适用于所选模型的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>File exceeds the import size limit. See the Graphics guide for manual LSFG 3.1 setup.</source>
+        <translation>文件超出导入大小限制。请参阅图形指南手动配置 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 3.1 is installed. Select 3.1 or update Lossless Scaling in Steam.</source>
+        <translation>当前仅安装了 LSFG 3.1。请选择 3.1 或在 Steam 中更新 Lossless Scaling。</translation>
+    </message>
+    <message>
+        <source>Only LSFG 4.0 is installed. Select 4.0 or choose a file with 3.1.</source>
+        <translation>当前仅安装了 LSFG 4.0。请选择 4.0 或选择包含 3.1 的文件。</translation>
+    </message>
+    <message>
+        <source>Cannot read the installed Lossless.dll. Choose another file.</source>
+        <translation>无法读取已安装的 Lossless.dll，请选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Selected model not found in Lossless.dll. Update Lossless Scaling in Steam or choose another file.</source>
+        <translation>在 Lossless.dll 中未找到所选模型。请在 Steam 中更新 Lossless Scaling 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Model missing. Install Lossless Scaling in Steam or browse to your Lossless.dll.</source>
+        <translation>缺少模型。请在 Steam 中安装 Lossless Scaling，或手动浏览选择 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file has no supported LSFG model. Choose Lossless.dll from the latest Steam release.</source>
+        <translation>此文件不含受支持的 LSFG 模型。请选择来自最新 Steam 版本的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>Cannot read this file. Choose a readable Lossless.dll.</source>
+        <translation>无法读取此文件，请选择可读的 Lossless.dll。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 3.1. Select 3.1 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 3.1。请选择 3.1 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>This file only supports LSFG 4.0. Select 4.0 or choose another file.</source>
+        <translation>此文件仅支持 LSFG 4.0。请选择 4.0 或选择其他文件。</translation>
+    </message>
+    <message>
+        <source>Could not create the model folder. Check folder permissions.</source>
+        <translation>无法创建模型文件夹，请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>Could not lock the model file. Check folder permissions.</source>
+        <translation>无法锁定模型文件，请检查文件夹权限。</translation>
+    </message>
+    <message>
+        <source>The installed Lossless.dll is a link. Replace it manually in the user folder.</source>
+        <translation>已安装的 Lossless.dll 是一个链接文件，请在用户文件夹中手动替换。</translation>
+    </message>
+    <message>
+        <source>All games share this file. A backup will be saved in the same folder. This change takes effect immediately.</source>
+        <translation>所有游戏共用此文件，系统将在同一文件夹中保存备份。更改将立即生效。</translation>
+    </message>
+    <message>
+        <source> Lichii could not verify the installed models. Keep the backup for other games and older builds.</source>
+        <translation> Lichii 无法验证已安装的模型。请保留备份，以供其他游戏或旧版本使用。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 3.1 support.</source>
+        <translation> 替换后将不再支持 LSFG 3.1。</translation>
+    </message>
+    <message>
+        <source> Restore the backup to use LSFG 3.1 in older builds or builds without LSFG 4.0.</source>
+        <translation> 如需在旧版本或不支持 LSFG 4.0 的版本中使用 LSFG 3.1，请恢复备份。</translation>
+    </message>
+    <message>
+        <source> With this file, LSFG 3.1 requires a GPU with FP16 support.</source>
+        <translation> 使用此文件时，LSFG 3.1 需要支持 FP16 的显卡。</translation>
+    </message>
+    <message>
+        <source> The replacement removes LSFG 4.0 support.</source>
+        <translation> 替换后将不再支持 LSFG 4.0。</translation>
+    </message>
+    <message>
+        <source>Replace Lossless.dll?</source>
+        <translation>替换 Lossless.dll？</translation>
+    </message>
+    <message>
+        <source>Replace</source>
+        <translation>替换</translation>
+    </message>
+    <message>
+        <source>Could not back up Lossless.dll. The existing file was kept.</source>
+        <translation>无法备份 Lossless.dll，已保留原有文件。</translation>
+    </message>
+    <message>
+        <source>Could not save Lossless.dll. Check the user folder permissions.</source>
+        <translation>无法保存 Lossless.dll，请检查用户文件夹权限。</translation>
+    </message>
+    <message>
+        <source>LSFG 3.1 4.0 models Lossless.dll Steam import</source>
+        <translation>LSFG 3.1 4.0 模型 Lossless.dll Steam 导入</translation>
+    </message>
+    <message>
+        <source>Frame generation</source>
+        <translation>帧生成</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+</context>
+<context>
+    <name>ReportNews</name>
+    <message>
+        <source>Graphics query timed out</source>
+        <translation>图形查询超时</translation>
+    </message>
+</context>
+<context>
+    <name>SentReportDialog</name>
+    <message>
+        <source>Your reply</source>
+        <translation>你的回复</translation>
+    </message>
+    <message>
+        <source>Write back to us</source>
+        <translation>给我们回复</translation>
+    </message>
+    <message>
+        <source>Send reply</source>
+        <translation>发送回复</translation>
+    </message>
+    <message>
+        <source>Sending…</source>
+        <translation>正在发送…</translation>
+    </message>
+    <message>
+        <source>Not sent. This report is no longer on our server.</source>
+        <translation>未发送。此报告已不在我们的服务器上。</translation>
+    </message>
+    <message>
+        <source>That’s %1 characters. A reply can have %2.</source>
+        <translation>当前已输入 %1 个字符，回复最多支持 %2 个字符。</translation>
+    </message>
+    <message>
+        <source>Thanks, we got your reply.</source>
+        <translation>感谢，我们已收到你的回复。</translation>
+    </message>
+    <message>
+        <source>You sent a lot of replies. Try again later.</source>
+        <translation>你发送的回复过多，请稍后再试。</translation>
+    </message>
+    <message>
+        <source>This report can’t take more replies.</source>
+        <translation>此报告无法接收更多回复。</translation>
+    </message>
+    <message>
+        <source>Our server can’t read this text. Try other words.</source>
+        <translation>服务器无法识别这段文本，请换个说法重试。</translation>
+    </message>
+    <message>
+        <source>Our server can’t take replies yet. Try again later.</source>
+        <translation>服务器暂未开放回复功能，请稍后再试。</translation>
+    </message>
+    <message>
+        <source>We can’t reach the report server. Try again when you’re online.</source>
+        <translation>无法连接报告服务器，请在联网后重试。</translation>
     </message>
 </context>
 </TS>

@@ -157,6 +157,7 @@ protected:
 
 private:
     void RetranslateUI();
+    void UpdateDesktopWidthHints();
     void UpdateResponsiveLayout(int width);
 
     QHBoxLayout* row;
@@ -177,6 +178,7 @@ private:
     int compact_minimum = 0;
     bool compact = false;
     bool compact_phone_layout = false;
+    bool desktop_widths_dirty = false;
 };
 
 class RunningTitleBar final : public WindowDragBar {
