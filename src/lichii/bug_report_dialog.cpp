@@ -366,14 +366,21 @@ public:
         row->addWidget(copy);
         connect(copy, &QAbstractButton::clicked, this, [this] {
             QGuiApplication::clipboard()->setText(id->text());
+            copied = true;
             copy->setText(BugReportCard::tr("Copied"));
         });
     }
 
     void SetId(const QString& report_id) {
         id->setText(report_id);
+        copied = false;
         copy->setText(BugReportCard::tr("Copy"));
         setHidden(report_id.isEmpty());
+    }
+
+    void RetranslateUI() {
+        name->setText(BugReportCard::tr("Report ID"));
+        copy->setText(copied ? BugReportCard::tr("Copied") : BugReportCard::tr("Copy"));
     }
 
     void ApplyScale(qreal factor) {
@@ -404,6 +411,7 @@ private:
     QLabel* name;
     QLabel* id;
     PillButton* copy;
+    bool copied{};
 };
 
 BugReportCard::BugReportCard(QWidget* area_, QWidget* parent)
@@ -726,6 +734,10 @@ void BugReportCard::Fit() {
 }
 
 void BugReportCard::RetranslateUI() {
+    setWindowTitle(tr("Bug report"));
+    close->setToolTip(tr("Close"));
+    close->setAccessibleName(tr("Close"));
+    id_row->RetranslateUI();
     retry->setText(tr("Try again"));
     open_folder->setText(tr("Open folder"));
     view->setText(tr("View report"));

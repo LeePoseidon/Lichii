@@ -942,12 +942,12 @@ void TopBar::SetFormFactor(BigPictureFormFactor factor, qreal next_scale) {
     compact_row->setContentsMargins(side, 0, right_side, tablet ? 4 : 8);
     compact_row->setSpacing(gap);
 
+    UpdateResponsiveLayout(width());
     if (form_factor == BigPictureFormFactor::Desktop && desktop_widths_dirty) {
         UpdateDesktopWidthHints();
+        UpdateResponsiveLayout(width());
         updateGeometry();
     }
-
-    UpdateResponsiveLayout(width());
 }
 
 void TopBar::SetPlatform(Lichii::LibraryPlatform platform) {

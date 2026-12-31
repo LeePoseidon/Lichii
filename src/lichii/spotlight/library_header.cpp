@@ -320,13 +320,19 @@ void LibraryHeader::SetCount(int games) {
 
 QString LibraryHeader::SortLabel(Lichii::LibrarySort key) const {
     using enum Lichii::LibrarySort;
+    const auto resolve = [](const char* source, const QString& header_text) {
+        if (header_text != QString::fromLatin1(source)) {
+            return header_text;
+        }
+        return QCoreApplication::translate("GameListModel", source);
+    };
     switch (key) {
     case Name:
-        return tr("Name");
+        return resolve("Name", tr("Name"));
     case PlayTime:
-        return tr("Play time");
+        return resolve("Play time", tr("Play time"));
     case Size:
-        return tr("Size");
+        return resolve("Size", tr("Size"));
     case Recent:
         return tr("Recently played");
     }

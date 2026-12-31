@@ -19549,6 +19549,26 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>See reports</source>
         <translation>查看报告</translation>
     </message>
+    <message>
+        <source>Bug report</source>
+        <translation>问题报告</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Report ID</source>
+        <translation>报告 ID</translation>
+    </message>
+    <message>
+        <source>Copy</source>
+        <translation>复制</translation>
+    </message>
+    <message>
+        <source>Copied</source>
+        <translation>已复制</translation>
+    </message>
 </context>
 <context>
     <name>AutomaticReportView</name>
