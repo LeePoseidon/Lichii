@@ -9905,6 +9905,7 @@ void MainWindow::OnLanguageChanged(const QString& locale) {
     }
     // The status bar's buttons are named in code, so retranslateUi leaves them as they were.
     UpdateStatusButtons();
+    RefreshSaveLine();
 #ifdef HAS_RESHADE
     UpdatePostShaderText();
 #endif

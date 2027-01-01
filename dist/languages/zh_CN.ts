@@ -5156,6 +5156,31 @@ Off (accurate): the game waits for every shader, so nothing is ever missing, but
         <source>Tells games you&apos;re offline unless you&apos;re in a room</source>
         <translation>除非已加入联机房间，否则向游戏报告为离线状态</translation>
     </message>
+    <message>
+        <location filename="../../src/lichii/configuration/configure_dialog.cpp" line="621"/>
+        <source>Backups and folder</source>
+        <translation>备份与文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/configuration/configure_dialog.cpp" line="621"/>
+        <source>Games</source>
+        <translation>游戏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/configuration/configure_dialog.cpp" line="653"/>
+        <source>Sync</source>
+        <translation>同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/configuration/configure_dialog.cpp" line="660"/>
+        <source>Move</source>
+        <translation>移动</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/configuration/configure_dialog.cpp" line="689"/>
+        <source>Saves</source>
+        <translation>存档</translation>
+    </message>
 </context>
 <context>
     <name>ConfigureFilesystem</name>
@@ -7714,6 +7739,16 @@ Current values are %1% and %2% respectively.</source>
         <source>Icons you pick are saved for this PC only: the NX archive is not changed.</source>
         <translation>所选图标仅保存在此电脑上，不会修改 NX 归档文件。</translation>
     </message>
+    <message>
+        <location filename="../../src/lichii/configuration/configure_per_game.cpp" line="711"/>
+        <source>Saves</source>
+        <translation>存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/configuration/configure_per_game.cpp" line="727"/>
+        <source>Backup</source>
+        <translation>备份</translation>
+    </message>
 </context>
 <context>
     <name>ConfigurePerGameAddons</name>
@@ -9769,6 +9804,11 @@ Please go to Configure -&gt; System -&gt; Network and make a selection.</source>
     <message>
         <source>Remove data</source>
         <translation>删除数据</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/game/game_list.cpp" line="1266"/>
+        <source>Saves</source>
+        <translation>存档</translation>
     </message>
 </context>
 <context>
@@ -13318,6 +13358,63 @@ NUP 文件未被修改。</translation>
     <message>
         <source> LSFG 4.0 is unavailable. Check Lossless Scaling in Graphics, SDR output and the log. Lichii Optical Flow is running instead.</source>
         <translation> LSFG 4.0 不可用。请检查“图形”中的 Lossless Scaling 配置、SDR 输出及日志。当前已改用 Lichii 光流补帧。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main.ui"/>
+        <source>&amp;Saves</source>
+        <translation>存档(&amp;S)</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main_window.cpp" line="1481"/>
+        <source>Your save is on this PC and goes up later. %1</source>
+        <translation>你的存档已保存在本机，稍后将自动上传。%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main_window.cpp" line="1485"/>
+        <source>There are two versions of your save of %1. Choose one in Settings, Saves, Sync.</source>
+        <translation>《%1》存在两个版本的存档。请前往「设置」→「存档」→「同步」中选择要保留的版本。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main_window.cpp" line="3847"/>
+        <source>The save isn't ready</source>
+        <translation>存档尚未就绪</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main_window.cpp" line="5160"/>
+        <source>Choose the folder with your saves</source>
+        <translation>选择存放存档的文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main_window.cpp" line="5212"/>
+        <source>Save not backed up yet</source>
+        <translation>存档尚未备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main_window.cpp" line="5217"/>
+        <source>Save backed up %1</source>
+        <comment>today, 13:42</comment>
+        <translation>存档已备份：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main_window.cpp" line="5218"/>
+        <source>Save last backed up %1</source>
+        <comment>today, 13:42</comment>
+        <translation>上次备份：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main_window.cpp" line="9577"/>
+        <source>Lichii closes when it is done</source>
+        <translation>完成后将关闭 Lichii</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main_window.cpp" line="9578"/>
+        <source>Backing up your save…</source>
+        <translation>正在备份你的存档…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/main_window.cpp" line="9589"/>
+        <source>Syncing your saves…</source>
+        <translation>正在同步你的存档…</translation>
     </message>
 </context>
 <context>
@@ -18615,6 +18712,16 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Screenshot saved</source>
         <translation>截图已保存</translation>
     </message>
+    <message>
+        <location filename="../../src/lichii/spotlight/fullscreen_hint.cpp" line="101"/>
+        <source>Save not backed up. %1</source>
+        <translation>存档未备份。%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/spotlight/fullscreen_hint.cpp" line="101"/>
+        <source>Save is safe. Lichii backed it up.</source>
+        <translation>存档已妥善保存，Lichii 已完成备份。</translation>
+    </message>
 </context>
 <context>
     <name>Spotlight::GetStarted</name>
@@ -19506,6 +19613,11 @@ Try again without the recipe? The game still runs from the NX archive, but the o
         <source>Change in Settings</source>
         <translation>在设置中更改</translation>
     </message>
+    <message>
+        <location filename="../../src/lichii/automatic_reports_dialog.cpp" line="274"/>
+        <source>When something goes wrong, they now also say how much memory was used and left, how much of it was the game’s, and the size of a request for more that was refused. If graphics can’t start, they also say the name of the error and the number of graphics cards. They are still anonymous.</source>
+        <translation>发生问题时，报告现在还会包含已用与剩余内存量、其中游戏占用的内存量，以及被拒绝的内存请求大小。如果图形系统无法启动，还会包含错误名称和显卡数量。所有报告仍保持匿名。</translation>
+    </message>
 </context>
 <context>
     <name>BugReportCard</name>
@@ -19844,6 +19956,2906 @@ Try again without the recipe? The game still runs from the NX archive, but the o
     <message>
         <source>We can’t reach the report server. Try again when you’re online.</source>
         <translation>无法连接报告服务器，请在联网后重试。</translation>
+    </message>
+</context>
+<context>
+    <name>AutomaticReportsQuestion</name>
+    <message>
+        <location filename="../../src/lichii/automatic_reports_dialog.cpp" line="161"/>
+        <source>How much PC and graphics memory was used and left, how much of it was the game's, and how much more was refused</source>
+        <translation>电脑内存与显存的已用和剩余量、其中游戏占用的内存量，以及被拒绝的额外内存请求量</translation>
+    </message>
+</context>
+<context>
+    <name>SaveDetails</name>
+    <message numerus="yes">
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="130"/>
+        <source>%1, %n file(s)</source>
+        <translation><numerusform>%1，共 %n 个文件</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="108"/>
+        <source>Before you played</source>
+        <translation>游玩前</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="110"/>
+        <source>After you played</source>
+        <translation>游玩后</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="112"/>
+        <source>Before you restored</source>
+        <translation>恢复前</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="114"/>
+        <source>Before you deleted the save</source>
+        <translation>删除存档前</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="116"/>
+        <source>Synced with another PC</source>
+        <translation>与另一台电脑同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="120"/>
+        <source>Your backup</source>
+        <translation>你的手动备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="327"/>
+        <source>From the same time</source>
+        <translation>时间相同</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="330"/>
+        <source>%n minute(s)</source>
+        <translation><numerusform>%n 分钟</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="332"/>
+        <source>%n hour(s)</source>
+        <translation><numerusform>%n 小时</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="333"/>
+        <source>%n day(s)</source>
+        <translation><numerusform>%n 天</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="334"/>
+        <source>%1 older</source>
+        <comment>18 hours older</comment>
+        <translation>早 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="335"/>
+        <source>%1 newer</source>
+        <comment>18 hours newer</comment>
+        <translation>晚 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="457"/>
+        <source>What you have now</source>
+        <translation>当前存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="463"/>
+        <source>Kept as a backup</source>
+        <translation>将保留为备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1616"/>
+        <source>%1 is running</source>
+        <translation>《%1》正在运行</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1617"/>
+        <source>Its save can change at any moment. Backing up, restoring and deleting wait until you stop. Lichii then makes a backup by itself.</source>
+        <translation>存档随时可能变化。备份、恢复和删除操作需等停止游戏后进行；停止时 Lichii 会自动创建一个备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1623"/>
+        <source>The save can't be read</source>
+        <translation>无法读取此存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1627"/>
+        <source>Change</source>
+        <translation>更改</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1629"/>
+        <source>Change how backups are made</source>
+        <translation>更改备份方式</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1632"/>
+        <source>Earlier versions</source>
+        <translation>历史版本</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="1634"/>
+        <source>The last %n are kept, and the ones you pin</source>
+        <translation><numerusform>保留最近 %n 个版本，以及你固定的备份</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1636"/>
+        <source>Lichii makes none by itself, because that is turned off</source>
+        <translation>自动备份已关闭，Lichii 不会自动创建备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1641"/>
+        <source>There is no backup of this save yet.</source>
+        <translation>此存档尚无任何备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1642"/>
+        <source>There are none yet.</source>
+        <translation>暂无历史版本。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1653"/>
+        <source>Show all %1</source>
+        <translation>显示全部 %1 个</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1694"/>
+        <source>The save of all profiles</source>
+        <translation>所有用户配置共享的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1694"/>
+        <source>Your save</source>
+        <translation>你的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1695"/>
+        <source>No save now</source>
+        <translation>当前没有存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1699"/>
+        <source>Reading the save…</source>
+        <translation>正在读取存档…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1701"/>
+        <source>Saved %1</source>
+        <translation>保存于 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1705"/>
+        <source>The game makes one when you play and save.</source>
+        <translation>游玩并在游戏内保存后，游戏会自动创建存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1706"/>
+        <source>Restore an earlier version, or start the game from the beginning.</source>
+        <translation>你可以恢复历史版本，或重新开始游戏。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1718"/>
+        <source>Open folder</source>
+        <translation>打开文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1726"/>
+        <source>Back up now</source>
+        <translation>立即备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1764"/>
+        <source>Not backed up yet</source>
+        <translation>尚未备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1764"/>
+        <source>The backups are damaged</source>
+        <translation>备份已损坏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1765"/>
+        <source>Make a backup to be able to go back</source>
+        <translation>创建一个备份，以便日后随时回退</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1768"/>
+        <source>Backed up on this PC</source>
+        <translation>已在本机备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1771"/>
+        <source>Changed since the last backup</source>
+        <translation>自上次备份以来已有更改</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1774"/>
+        <source>Last played</source>
+        <translation>上次游玩</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1822"/>
+        <source>This backup is damaged</source>
+        <translation>此备份已损坏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1824"/>
+        <source>You made this</source>
+        <translation>手动创建</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1832"/>
+        <source>Kept until you delete it</source>
+        <translation>保留至手动删除</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1833"/>
+        <source>Same as your save</source>
+        <translation>与当前存档相同</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1865"/>
+        <source>Restore</source>
+        <translation>恢复</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1866"/>
+        <source>Restore %1, %2</source>
+        <translation>恢复 %1（%2）</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1878"/>
+        <source>More for %1, %2</source>
+        <translation>%1（%2）的更多操作</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1888"/>
+        <source>Copy</source>
+        <translation>复制</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1889"/>
+        <source>Copy to a modified Switch</source>
+        <translation>复制到已改装的 Switch</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1895"/>
+        <source>Makes a ZIP that JKSV can restore. Experimental for Switch 2.</source>
+        <translation>生成可供 JKSV 恢复的 ZIP 文件。Switch 2 支持仍处于实验阶段。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1896"/>
+        <source>Makes a ZIP that JKSV can restore</source>
+        <translation>生成可供 JKSV 恢复的 ZIP 文件</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1901"/>
+        <source>Delete</source>
+        <translation>删除</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1903"/>
+        <source>Delete this save</source>
+        <translation>删除此存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1908"/>
+        <source>Lichii makes a backup first</source>
+        <translation>Lichii 会先创建一个备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1922"/>
+        <source>Give it a name</source>
+        <translation>命名备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1922"/>
+        <source>Rename</source>
+        <translation>重命名</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1925"/>
+        <source>Don't keep it for good</source>
+        <translation>取消永久保留</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1925"/>
+        <source>Keep until I delete it</source>
+        <translation>保留至手动删除</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1929"/>
+        <source>Delete this backup</source>
+        <translation>删除此备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1992"/>
+        <source>Name this backup</source>
+        <translation>为此备份命名</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1993"/>
+        <source>Optional. Backups you make yourself stay until you delete them.</source>
+        <translation>可选。你手动创建的备份会一直保留，直到你手动删除。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1994"/>
+        <source>Back up</source>
+        <translation>备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1994"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1999"/>
+        <source>Backing up…</source>
+        <translation>正在备份…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2009"/>
+        <source>Goes back to</source>
+        <translation>将恢复的版本</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2016"/>
+        <source>Lichii can't look inside a save, so it can't say how far you were.</source>
+        <translation>Lichii 无法查看存档内部内容，因此无法判断具体进度。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2018"/>
+        <source>If this is the wrong one, restore the backup it makes now.</source>
+        <translation>如果选错了版本，可以恢复刚刚自动创建的备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2022"/>
+        <source>Go back to this version?</source>
+        <translation>要恢复到此版本吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2024"/>
+        <source>Restore this version</source>
+        <translation>恢复此版本</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2034"/>
+        <source>Undoing…</source>
+        <translation>正在撤销…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2034"/>
+        <source>Restoring…</source>
+        <translation>正在恢复…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2047"/>
+        <source>Play</source>
+        <translation>开始游戏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2047"/>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2050"/>
+        <source>Undo</source>
+        <translation>撤销</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2052"/>
+        <source>The one from %1 is in the list as “%2”.</source>
+        <translation>%1 的原存档已保留在列表中，名称为“%2”。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2056"/>
+        <source>Close</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2062"/>
+        <source>Your save from %1 is back</source>
+        <translation>已恢复 %1 的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2074"/>
+        <source>Delete this save?</source>
+        <translation>确定要删除此存档吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2075"/>
+        <source>The game starts from the beginning.</source>
+        <translation>游戏将从头开始。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2076"/>
+        <source>Lichii makes a backup first. It stays on this PC, so you can go back.</source>
+        <translation>Lichii 会先创建一个备份并保留在本机，你可以随时恢复。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2078"/>
+        <source>Delete save</source>
+        <translation>删除存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2078"/>
+        <source>Keep it</source>
+        <translation>保留存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2083"/>
+        <source>Deleting…</source>
+        <translation>正在删除…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2094"/>
+        <source>Lichii makes a ZIP that JKSV can restore. Choose the SD card, and it goes where JKSV looks for it. Any other folder works too.</source>
+        <translation>Lichii 会生成一个可供 JKSV 恢复的 ZIP 文件。选择 SD 卡时会自动放到 JKSV 的目录中，也可以保存到任意其他文件夹。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2096"/>
+        <source>Your save in Lichii stays as it is.</source>
+        <translation>Lichii 中的存档将保持不变。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2097"/>
+        <source>Choose the SD card or a folder</source>
+        <translation>选择 SD 卡或文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2099"/>
+        <source>A Switch 2 that isn't modified can't load it. Moving Switch 2 saves is experimental and may not work.</source>
+        <translation>未改装的 Switch 2 无法加载该存档。迁移 Switch 2 存档仍处于实验阶段，可能无法正常工作。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2101"/>
+        <source>A Switch that isn't modified can't load it.</source>
+        <translation>未改装的 Switch 无法加载该存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2109"/>
+        <source>Choose the SD card or a folder for the ZIP</source>
+        <translation>选择存放 ZIP 的 SD 卡或文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2124"/>
+        <source>Copying…</source>
+        <translation>正在复制…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2142"/>
+        <source>Make a backup in JKSV first</source>
+        <translation>请先在 JKSV 中创建一份备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2143"/>
+        <source>JKSV has no folder for %1 on this card yet. Put the card in your Switch, open JKSV and back up the save of this game. Then try again. With that backup you can also go back to the save that is on your Switch now.</source>
+        <translation>此存储卡上的 JKSV 目录里还没有《%1》的文件夹。请将卡插回 Switch，打开 JKSV 为该游戏备份一次存档后再重试。有了那份备份，之后也能随时还原回 Switch 上当前的存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2148"/>
+        <source>Choose again</source>
+        <translation>重新选择</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2157"/>
+        <source>The ZIP needs %1, and there is %2 left.</source>
+        <translation>生成 ZIP 需要 %1 空间，但仅剩余 %2。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2160"/>
+        <source>The ZIP had errors when Lichii read it back. Try another card or folder.</source>
+        <translation>Lichii 回读校验该 ZIP 时发现错误。请更换存储卡或文件夹后重试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2165"/>
+        <source>The save wasn't copied</source>
+        <translation>存档未能复制</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2177"/>
+        <source>Back up the save that is on your Switch now</source>
+        <translation>先备份 Switch 上现有的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2178"/>
+        <source>Use JKSV for that. Restoring replaces it, and Lichii can't bring it back.</source>
+        <translation>请用 JKSV 完成备份。恢复操作会覆盖现有存档，Lichii 无法帮你找回。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2180"/>
+        <source>Put the ZIP next to that backup</source>
+        <translation>将该 ZIP 放在那份备份旁边</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2181"/>
+        <source>JKSV made a folder for the game in “JKSV” on the SD card.</source>
+        <translation>JKSV 已在 SD 卡的“JKSV”目录中为该游戏建好了文件夹。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2183"/>
+        <source>Restore the ZIP in JKSV</source>
+        <translation>在 JKSV 中恢复该 ZIP</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2185"/>
+        <source>Choose Device, then the game, then “%1”.</source>
+        <translation>选择 Device，然后选择对应游戏，再选择“%1”。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2186"/>
+        <source>Choose your user, then the game, then “%1”.</source>
+        <translation>选择你的用户，然后选择对应游戏，再选择“%1”。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2187"/>
+        <source>Start the game and look at your progress</source>
+        <translation>启动游戏并检查进度</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2188"/>
+        <source>If something is wrong, restore the backup from step 1.</source>
+        <translation>如果发现异常，请恢复第 1 步中创建的备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2189"/>
+        <source>We haven't tested this restore on a console.</source>
+        <translation>我们尚未在实机上测试过此恢复流程。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2191"/>
+        <source>For Switch 2 it is experimental.</source>
+        <translation>Switch 2 上的此功能仍处于实验阶段。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2196"/>
+        <source>This save is larger than the game asks for at first, so it may not fit.</source>
+        <translation>此存档大于游戏初始申请的空间，主机可能放不下。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2200"/>
+        <source>The save is on the card</source>
+        <translation>存档已复制到存储卡</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2201"/>
+        <source>The ZIP is ready</source>
+        <translation>ZIP 文件已就绪</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2203"/>
+        <source>Show in folder</source>
+        <translation>在文件夹中显示</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2215"/>
+        <source>Save</source>
+        <translation>保存</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2220"/>
+        <source>Saving…</source>
+        <translation>正在保存…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2236"/>
+        <source>Delete this backup?</source>
+        <translation>确定要删除此备份吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2237"/>
+        <source>“%1”, %2. You can't get it back.</source>
+        <translation>“%1”，%2。删除后无法找回。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2239"/>
+        <source>Your save stays as it is.</source>
+        <translation>你的当前存档将保持不变。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2240"/>
+        <source>Delete backup</source>
+        <translation>删除备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2255"/>
+        <source>That didn't work</source>
+        <translation>操作未能完成</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2257"/>
+        <source>Your save wasn't touched.</source>
+        <translation>你的存档未被改动。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2258"/>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2274"/>
+        <source>Another Lichii window is open</source>
+        <translation>另一个 Lichii 窗口处于打开状态</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2275"/>
+        <source>Check again</source>
+        <translation>重新检查</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2279"/>
+        <source>Not enough room</source>
+        <translation>空间不足</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2281"/>
+        <source>Your save wasn't touched. Lichii never replaces a save it can't back up first.</source>
+        <translation>你的存档未被改动。若无法先完成备份，Lichii 绝不会替换原有存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2282"/>
+        <source>Free up space</source>
+        <translation>释放空间</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2283"/>
+        <source>Choose another folder</source>
+        <translation>选择其他文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2287"/>
+        <source>The backup folder is gone</source>
+        <translation>备份文件夹不见了</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2288"/>
+        <source>Look again</source>
+        <translation>重新查找</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2303"/>
+        <source>Use the one from %1</source>
+        <comment>a day and time</comment>
+        <translation>使用 %1 的备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2310"/>
+        <source>Lichii keeps this one</source>
+        <translation>Lichii 会保留此备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2314"/>
+        <source>Nothing is lost. Lichii tries again at the next start.</source>
+        <translation>存档不会丢失。Lichii 会在下次启动时重试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2318"/>
+        <source>Try again</source>
+        <translation>重试</translation>
+    </message>
+</context>
+<context>
+    <name>SaveFolders</name>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="538"/>
+        <source>There is nothing to remove</source>
+        <translation>没有可清理的备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="539"/>
+        <source>Lichii only has the last backup of each save and the ones you pinned.</source>
+        <translation>Lichii 当前仅保留了每个存档的最新备份以及你固定的备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="541"/>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="545"/>
+        <source>Remove old backups?</source>
+        <translation>清理旧备份？</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="546"/>
+        <source>This frees %1 and removes %n backup(s).</source>
+        <translation><numerusform>这将释放 %1 空间并移除 %n 个备份。</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="549"/>
+        <source>The last backup of each save and the ones you pinned stay.</source>
+        <translation>每个存档的最新备份和你固定的备份会予以保留。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="551"/>
+        <source>Remove them</source>
+        <translation>清理</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="551"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="563"/>
+        <source>Not all of them could be removed</source>
+        <translation>部分旧备份未能移除</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2379"/>
+        <source>Free up space</source>
+        <translation>释放空间</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2382"/>
+        <source>Backups</source>
+        <translation>备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2388"/>
+        <source>Versions to keep</source>
+        <translation>保留版本数</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2397"/>
+        <source>Last %1</source>
+        <translation>最近 %1 个</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2403"/>
+        <source>Back up before and after you play</source>
+        <translation>游玩前后自动备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2404"/>
+        <source>Only when the save changed</source>
+        <translation>仅在存档发生变化时备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2407"/>
+        <source>For each save. The ones you pin don't count.</source>
+        <translation>针对每个存档生效；已固定的备份不计入数量限制。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2411"/>
+        <source>Where they are</source>
+        <translation>存放位置</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2415"/>
+        <source>Open</source>
+        <translation>打开</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2434"/>
+        <source>Move the saves</source>
+        <translation>移动存档目录</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2437"/>
+        <source>Saves</source>
+        <translation>存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2438"/>
+        <source>Open the save folder</source>
+        <translation>打开存档文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2439"/>
+        <source>Move</source>
+        <translation>移动</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2440"/>
+        <source>Move the backups</source>
+        <translation>移动备份目录</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2445"/>
+        <source>Open the backup folder</source>
+        <translation>打开备份文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2455"/>
+        <source>Saves without a profile</source>
+        <translation>无关联用户配置的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2457"/>
+        <source>Look at them</source>
+        <translation>查看</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2463"/>
+        <source>Their profile is gone</source>
+        <translation>对应的用户配置已不存在</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2479"/>
+        <source>Backup folder</source>
+        <translation>备份文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2540"/>
+        <source>None yet</source>
+        <translation>暂无备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2543"/>
+        <source>%1 of %2</source>
+        <comment>41 versions of 6 saves</comment>
+        <translation>%2，共 %1</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="2544"/>
+        <source>%n version(s)</source>
+        <translation><numerusform>%n 个版本</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="2545"/>
+        <source>%n save(s)</source>
+        <translation><numerusform>%n 个存档</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2549"/>
+        <source>%1 can't be found</source>
+        <translation>找不到 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2555"/>
+        <source>%1 can't be found. Lichii uses %2 until it is back.</source>
+        <translation>找不到 %1。在它恢复前，Lichii 暂时使用 %2。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2564"/>
+        <source>Your saves and backups are on the same drive</source>
+        <translation>你的存档和备份位于同一块磁盘上</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2565"/>
+        <source>If that drive breaks, both are gone. Move the backups to another drive to be safer.</source>
+        <translation>如果该磁盘损坏，存档和备份都会丢失。建议将备份移动到另一块磁盘以提高安全性。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2569"/>
+        <source>Your saves and backups are on different drives</source>
+        <translation>你的存档和备份位于不同的磁盘上</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2570"/>
+        <source>If one drive breaks, you still have the other.</source>
+        <translation>即使其中一块磁盘损坏，另一块上仍有副本。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2589"/>
+        <source>Choose a folder for the backups</source>
+        <translation>选择存放备份的文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2603"/>
+        <source>Choose another folder</source>
+        <translation>选择其他文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2604"/>
+        <source>Backups can't go into the folder with the saves.</source>
+        <translation>不能将备份文件夹放到存档文件夹内部。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2615"/>
+        <source>Moving…</source>
+        <translation>正在移动…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2639"/>
+        <source>The backups didn't move</source>
+        <translation>备份未能移动</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2641"/>
+        <source>A backup is being made. Try again when it is done.</source>
+        <translation>正在创建备份。请等待其完成后重试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2643"/>
+        <source>They are all still in the old folder.</source>
+        <translation>所有备份仍完好保留在原文件夹中。</translation>
+    </message>
+</context>
+<context>
+    <name>SaveManager</name>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="168"/>
+        <source>The game is running, so its save can change at any moment. Stop the game first.</source>
+        <translation>游戏正在运行，存档随时可能变化。请先停止游戏。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="171"/>
+        <source>Another Lichii window is working on this save. Try again when it is done.</source>
+        <translation>另一个 Lichii 窗口正在操作此存档。请等待其完成后重试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="173"/>
+        <source>%1 can't be found. Is a drive unplugged?</source>
+        <translation>找不到 %1。请检查对应磁盘是否已断开连接。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="175"/>
+        <source>The backup folder %1 can't be found. Is a drive unplugged?</source>
+        <translation>找不到备份文件夹 %1。请检查对应磁盘是否已断开连接。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="178"/>
+        <source>There is no room for a backup. It needs %1 and the drive has %2 left.</source>
+        <translation>磁盘空间不足，无法创建备份。需要 %1，但该磁盘仅剩 %2。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="181"/>
+        <source>%1 can't be read.</source>
+        <translation>无法读取 %1。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="183"/>
+        <source>%1 can't be written.</source>
+        <translation>无法写入 %1。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="185"/>
+        <source>Another program changed the save meanwhile. Close it and try again.</source>
+        <translation>其他程序在操作期间修改了存档。请关闭该程序后重试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="187"/>
+        <source>Another program has the save open. Close it and try again.</source>
+        <translation>其他程序正占用此存档。请关闭该程序后重试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="189"/>
+        <source>The save has a link or a file name that Lichii can't back up: %1</source>
+        <translation>存档包含 Lichii 无法备份的符号链接或文件名：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="192"/>
+        <source>The backup can't be read back.</source>
+        <translation>无法回读校验该备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="193"/>
+        <source>%1 of %2 files in the backup changed since Lichii made it.</source>
+        <translation>自 Lichii 创建以来，该备份中 %2 个文件里有 %1 个已被更改。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="197"/>
+        <source>This backup is gone.</source>
+        <translation>此备份已不存在。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="199"/>
+        <source>This is the only copy of this save.</source>
+        <translation>这是该存档的唯一副本。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="201"/>
+        <source>%1 is larger than any save.</source>
+        <translation>%1 的大小超出了任何存档的合理范围。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="203"/>
+        <source>%1 doesn't hold one save of a game.</source>
+        <translation>%1 不包含单个游戏的有效存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="205"/>
+        <source>An earlier restore stopped halfway, and Lichii can't put the save back yet: %1</source>
+        <translation>此前的一次恢复操作中途中断，Lichii 暂时无法还原该存档：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="208"/>
+        <source>The backup took too long.</source>
+        <translation>备份耗时过长。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="311"/>
+        <source>Switch 2</source>
+        <translation>Switch 2</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="311"/>
+        <source>Switch 1</source>
+        <translation>Switch 1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_manager.cpp" line="325"/>
+        <source>Unknown game %1</source>
+        <translation>未知游戏 %1</translation>
+    </message>
+</context>
+<context>
+    <name>SaveSyncManager</name>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="75"/>
+        <source>Another PC</source>
+        <translation>另一台电脑</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="128"/>
+        <source>Saved %1</source>
+        <translation>保存于 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="201"/>
+        <source>%1 can't be found. Is a drive unplugged, or is there no connection?</source>
+        <translation>找不到 %1。请检查磁盘是否已断开连接，或网络是否畅通。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="204"/>
+        <source>The server can't be reached: %1</source>
+        <translation>无法连接到服务器：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="206"/>
+        <source>The server's certificate isn't trusted, so Lichii didn't send your password: %1</source>
+        <translation>服务器证书不受信任，Lichii 未发送你的密码：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="209"/>
+        <source>There is no WebDAV folder at this address. Copy the address from the settings of your server.</source>
+        <translation>此地址处没有 WebDAV 文件夹。请从你的服务器设置中复制正确的地址。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="213"/>
+        <source>Lichii needs your password for this place.</source>
+        <translation>Lichii 需要此位置的密码。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="215"/>
+        <source>This password doesn't open the configuration of rclone.</source>
+        <translation>此密码无法打开 rclone 配置。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="216"/>
+        <source>The server doesn't accept the name or password.</source>
+        <translation>服务器不接受该用户名或密码。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="218"/>
+        <source>Lichii can't start rclone. Is it still installed?</source>
+        <translation>Lichii 无法启动 rclone。请检查它是否仍已安装。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="220"/>
+        <source>rclone says: %1</source>
+        <translation>rclone 返回信息：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="222"/>
+        <source>There is no folder “%1”.</source>
+        <translation>找不到文件夹“%1”。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="224"/>
+        <source>There is no room left for your saves there.</source>
+        <translation>目标位置已无剩余空间存放你的存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="226"/>
+        <source>Lichii can't write there. Check whether you are allowed to.</source>
+        <translation>Lichii 无法写入该位置。请检查你是否拥有写入权限。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="229"/>
+        <source>The save isn't there in full yet. Wait until the other PC or your sync app is done, and try again.</source>
+        <translation>该存档尚未完全同步到位。请等待另一台电脑或同步应用完成后再试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="232"/>
+        <source>It was stopped. The rest goes on the next time.</source>
+        <translation>同步已停止。剩余内容将在下次继续。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="234"/>
+        <source>Something went wrong: %1</source>
+        <translation>出现错误：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="236"/>
+        <source>The folder “%1” is gone or empty.</source>
+        <translation>文件夹“%1”已消失或为空。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="239"/>
+        <source>One of the saves just changed. Look at them again.</source>
+        <translation>其中一个存档刚刚发生了变化。请重新查看。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="241"/>
+        <source>Another Lichii window is syncing. Try again when it is done.</source>
+        <translation>另一个 Lichii 窗口正在同步。请等待其完成后重试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="396"/>
+        <source>Sending %1</source>
+        <translation>正在上传 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="396"/>
+        <source>Getting %1</source>
+        <translation>正在下载 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="399"/>
+        <source>%1 (%2 of %3)</source>
+        <comment>Sending Mario Kart World (2 of 5)</comment>
+        <translation>%1（%2/%3）</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="605"/>
+        <source>Password</source>
+        <translation>密码</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="614"/>
+        <source>Password of your rclone configuration</source>
+        <translation>rclone 配置密码</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="615"/>
+        <source>Password of %1 on %2</source>
+        <translation>%2 上 %1 的密码</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="618"/>
+        <source>Lichii needs it to look for a newer save.</source>
+        <translation>Lichii 需要密码才能检查是否有更新的存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="620"/>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="620"/>
+        <source>Play without syncing</source>
+        <translation>不同步直接游玩</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="622"/>
+        <source>Lichii forgets it when it closes.</source>
+        <translation>Lichii 关闭后会清除该密码。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="667"/>
+        <source>Try again</source>
+        <translation>重试</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="668"/>
+        <source>Play without a save</source>
+        <translation>不使用存档游玩</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="669"/>
+        <source>Play with this PC's save</source>
+        <translation>使用本机存档游玩</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="679"/>
+        <source>No save is lost. Lichii looks at them again the next time.</source>
+        <translation>存档不会丢失。Lichii 下次会重新检查。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="684"/>
+        <source>Looking for a newer save…</source>
+        <translation>正在检查是否有更新的存档…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="684"/>
+        <source>Start without it</source>
+        <translation>跳过并直接开始</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="721"/>
+        <source>That didn't work yet</source>
+        <translation>暂时未能成功</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="774"/>
+        <source>%1 has a newer save</source>
+        <comment>the name of a PC</comment>
+        <translation>%1 上有更新的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="776"/>
+        <source>%1, saved there %2. You deleted the save on this PC.</source>
+        <translation>%1，远程保存于 %2。你已删除本机上的此存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="778"/>
+        <source>%1, saved there %2. This PC has no save of it yet.</source>
+        <translation>%1，远程保存于 %2。本机尚未有此游戏的存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="780"/>
+        <source>%1, saved there %2. This PC's save didn't change since they were last the same.</source>
+        <translation>%1，远程保存于 %2。自上次一致以来，本机存档未发生更改。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="783"/>
+        <source>This PC's save is backed up first.</source>
+        <translation>会先备份本机存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="784"/>
+        <source>Use it and play</source>
+        <translation>使用该存档并开始游玩</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="786"/>
+        <source>If you play without it, Lichii asks later which save to go on with.</source>
+        <translation>如果你跳过它直接游玩，Lichii 稍后会询问你要继续使用哪份存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="798"/>
+        <source>Getting the save from %1…</source>
+        <translation>正在从 %1 获取存档…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="798"/>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="818"/>
+        <source>The newer save isn't here</source>
+        <translation>未能获取更新的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="819"/>
+        <source>This PC's save wasn't touched.</source>
+        <translation>本机存档未被改动。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="850"/>
+        <source>This PC</source>
+        <translation>本机</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="850"/>
+        <source>Use this PC's save</source>
+        <translation>使用本机存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="854"/>
+        <source>Use the save from %1</source>
+        <translation>使用来自 %1 的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="857"/>
+        <source>If you decide later, you play with this PC's save. Nothing goes up or down for this game until you choose.</source>
+        <translation>如果稍后决定，你将使用本机存档游玩。在你选择之前，此游戏的存档不会上传或下载。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="859"/>
+        <source>Nothing goes up or down for this game until you choose.</source>
+        <translation>在你选择之前，此游戏的存档不会上传或下载。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="862"/>
+        <source>Which save do you want to go on with?</source>
+        <translation>要继续使用哪一份存档？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="863"/>
+        <source>%1 was played on two PCs, and one didn't have the other's save yet. Lichii can't see how far each one is.</source>
+        <translation>《%1》曾在两台电脑上游玩，且其中一台尚未同步另一台的存档。Lichii 无法判断哪边进度更新。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="866"/>
+        <source>The save you don't pick is kept as a pinned backup on this PC. You can go back to it at any time.</source>
+        <translation>未选中的那份存档会作为固定备份保留在本机。你可以随时恢复它。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="868"/>
+        <source>Decide later</source>
+        <translation>稍后决定</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="878"/>
+        <source>Keeping a backup and changing the save…</source>
+        <translation>正在创建备份并切换存档…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_manager.cpp" line="898"/>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+</context>
+<context>
+    <name>SaveSyncPage</name>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="99"/>
+        <source>“%1” on %2</source>
+        <translation>%2 上的“%1”</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="123"/>
+        <source>Another PC</source>
+        <translation>另一台电脑</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="126"/>
+        <source>Off</source>
+        <translation>关</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="127"/>
+        <source>Stays on this PC</source>
+        <translation>仅保留在本机</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="130"/>
+        <source>Not synced</source>
+        <translation>未同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="135"/>
+        <source>Up to date</source>
+        <translation>已是最新</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="137"/>
+        <source>Changed here</source>
+        <translation>本机有更改</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="139"/>
+        <source>Goes up after you stop the game</source>
+        <translation>关闭游戏后上传</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="140"/>
+        <source>Goes up with the next sync</source>
+        <translation>下次同步时上传</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="143"/>
+        <source>Not on this PC</source>
+        <translation>不在本机</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="144"/>
+        <source>%1 has a newer save</source>
+        <translation>%1 上有更新的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="145"/>
+        <source>Saved there %1</source>
+        <translation>远程保存于 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="147"/>
+        <source>Two versions</source>
+        <translation>存在两个版本</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="148"/>
+        <source>Nothing goes up or down until you choose</source>
+        <translation>在你选择之前不会上传或下载</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="151"/>
+        <source>On again</source>
+        <translation>已重新开启</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="152"/>
+        <source>Lichii looks at it with the next sync</source>
+        <translation>Lichii 将在下次同步时检查它</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="170"/>
+        <source>Sync saves</source>
+        <translation>同步存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="170"/>
+        <source>Cloud saves</source>
+        <translation>云存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="170"/>
+        <source>Save sync folder</source>
+        <translation>存档同步文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="201"/>
+        <source>Keep your saves on more than one PC</source>
+        <translation>在多台电脑之间保持存档同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="204"/>
+        <source>Lichii copies them to a place that you choose. You need no account, and we never see your saves.</source>
+        <translation>Lichii 会将存档复制到你选择的位置。无需注册账号，我们也绝不会看到你的存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="211"/>
+        <source>Choose a folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="218"/>
+        <source>A folder that you already sync</source>
+        <translation>你已在同步的文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="219"/>
+        <source>OneDrive, Dropbox, iCloud Drive, Syncthing or a network drive. Your own app does the uploading. Lichii can't see when it is done, so wait for it before you go on with another PC.</source>
+        <translation>如 OneDrive、Dropbox、iCloud Drive、Syncthing 或网络驱动器。上传由你的同步应用完成。Lichii 无法得知何时上传完毕，请在另一台电脑继续游玩前先等待其完成。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="223"/>
+        <source>Enter the address</source>
+        <translation>输入地址</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="230"/>
+        <source>Your own server</source>
+        <translation>你自己的服务器</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="231"/>
+        <source>Nextcloud, a NAS or another server with WebDAV. Lichii talks to it directly and sees when a save has arrived.</source>
+        <translation>Nextcloud、NAS 或其他支持 WebDAV 的服务器。Lichii 会直接与其通信，并准确得知存档是否已同步到位。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="234"/>
+        <source>Use rclone</source>
+        <translation>使用 rclone</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="240"/>
+        <source>Google Drive, OneDrive, Dropbox and others, with rclone</source>
+        <translation>通过 rclone 使用 Google Drive、OneDrive、Dropbox 等网盘</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="241"/>
+        <source>rclone is a free program that you set up yourself. Lichii uses a place that you already added to it.</source>
+        <translation>rclone 是一款免费程序，需由你自行配置。Lichii 会使用你已在其中添加的存储位置。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="250"/>
+        <source>What goes up</source>
+        <translation>会上传的内容</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="251"/>
+        <source>The saves of your profile, and the ones that all profiles share</source>
+        <translation>当前用户配置的存档，以及所有用户配置共享的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="252"/>
+        <source>The last %1 versions of each</source>
+        <translation>每个存档最近的 %1 个版本</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="253"/>
+        <source>The name of this PC and of your profile, and when you saved</source>
+        <translation>本机名称、用户配置名称及保存时间</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="255"/>
+        <source>What never goes up</source>
+        <translation>绝不会上传的内容</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="256"/>
+        <source>Games, updates and DLC</source>
+        <translation>游戏本体、更新补丁和 DLC</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="256"/>
+        <source>Keys and firmware</source>
+        <translation>密钥和固件</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="257"/>
+        <source>Mods, settings and logs</source>
+        <translation>Mod、设置和日志</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="259"/>
+        <source>When</source>
+        <translation>同步时机</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="260"/>
+        <source>Before a game starts, Lichii looks for a newer save</source>
+        <translation>启动游戏前，Lichii 会检查是否有更新的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="261"/>
+        <source>After you stop, the new one goes up</source>
+        <translation>停止游戏后，新存档会自动上传</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="262"/>
+        <source>Without a connection you just play, and it goes up later</source>
+        <translation>无网络连接时可照常游玩，稍后会自动上传</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="276"/>
+        <source>Through rclone</source>
+        <translation>通过 rclone</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="277"/>
+        <source>%1, through rclone</source>
+        <translation>%1（通过 rclone）</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="280"/>
+        <source>User %1</source>
+        <translation>用户 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="293"/>
+        <source>%1 · This PC is called %2</source>
+        <translation>%1 · 本机名称：%2</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="298"/>
+        <source>Open</source>
+        <translation>打开</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="300"/>
+        <source>Open the folder</source>
+        <translation>打开文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="306"/>
+        <source>Turn off</source>
+        <translation>关闭同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="328"/>
+        <source>Syncing…</source>
+        <translation>正在同步…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="330"/>
+        <source>Some saves still have to go up</source>
+        <translation>部分存档仍待上传</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="332"/>
+        <source>Ready</source>
+        <translation>就绪</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="333"/>
+        <source>Last synced %1</source>
+        <translation>上次同步：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="336"/>
+        <source>Stop</source>
+        <translation>停止</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="336"/>
+        <source>Sync now</source>
+        <translation>立即同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="349"/>
+        <source>Sign in</source>
+        <translation>登录</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="381"/>
+        <source>Send them again</source>
+        <translation>重新上传</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="386"/>
+        <source>Your saves on this PC are all still here</source>
+        <translation>本机上的所有存档都完好无损</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="388"/>
+        <source>Lichii stopped syncing, because the folder %1 is gone or empty. If you deleted it, send your saves again.</source>
+        <translation>Lichii 已停止同步，因为文件夹 %1 已消失或为空。如果你删除了该文件夹，请重新上传你的存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="391"/>
+        <source>Lichii stopped syncing, because the folder “%1” is gone or empty. If a drive isn't connected, connect it. If you deleted the folder, send your saves again.</source>
+        <translation>Lichii 已停止同步，因为文件夹“%1”已消失或为空。如果对应磁盘未连接，请先连接；如果你删除了该文件夹，请重新上传你的存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="401"/>
+        <source>Sync them too</source>
+        <translation>一并同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="408"/>
+        <source>The saves of %1 aren't synced</source>
+        <translation>%1 的存档尚未开启同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="422"/>
+        <source>No saves yet. They go up after you play.</source>
+        <translation>暂无存档。游玩并保存后将自动上传。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="444"/>
+        <source>Games</source>
+        <translation>游戏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="445"/>
+        <source>%1 of %2 are synced</source>
+        <comment>numbers of saves</comment>
+        <translation>已同步 %1/%2</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="494"/>
+        <source>Saved %1</source>
+        <translation>保存于 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="497"/>
+        <source>Shared by all profiles</source>
+        <translation>所有用户配置共享</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="513"/>
+        <source>Compare</source>
+        <translation>对比</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="514"/>
+        <source>Compare the saves of %1</source>
+        <translation>对比《%1》的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="526"/>
+        <source>Get it</source>
+        <translation>获取</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="527"/>
+        <source>Get the save of %1</source>
+        <translation>获取《%1》的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="535"/>
+        <source>Sync %1</source>
+        <translation>同步《%1》</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="546"/>
+        <source>Lichii can't remember this</source>
+        <translation>Lichii 无法记住此设置</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="563"/>
+        <source>Choose a folder that your sync app keeps the same</source>
+        <translation>选择一个由同步应用保持同步的文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="587"/>
+        <source>Choose another folder</source>
+        <translation>选择其他文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="588"/>
+        <source>Lichii keeps your saves or their backups in this one.</source>
+        <translation>Lichii 已将此文件夹用作存档目录或备份目录。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="589"/>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="604"/>
+        <source>Address of a folder on the server</source>
+        <translation>服务器上的文件夹地址</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="608"/>
+        <source>Name</source>
+        <translation>用户名</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="609"/>
+        <source>Password</source>
+        <translation>密码</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="617"/>
+        <source>The password only goes to this server.</source>
+        <translation>此密码只会发送到该服务器。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="618"/>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="618"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="620"/>
+        <source>Do you sign in there with a code from your phone? Then make an app password in your account on the server and use that one.</source>
+        <translation>该账号是否启用了手机验证码登录？如果是，请在服务器账号设置中创建应用专用密码并使用该密码。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="630"/>
+        <source>That isn't an address</source>
+        <translation>这不是有效的地址</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="631"/>
+        <source>It looks like https://cloud.example.org/files/</source>
+        <translation>格式应类似于 https://cloud.example.org/files/</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="638"/>
+        <source>Others can read this connection</source>
+        <translation>其他人可能窃听此连接</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="639"/>
+        <source>The address starts with http, and %1 doesn't look like a server in your home. Everyone between you and it can read your password and your saves. Use https if the server has it.</source>
+        <translation>该地址以 http 开头，且 %1 看起来不像局域网内的家庭服务器。链路上的任何人都可能读取你的密码和存档。如果服务器支持，请改用 https。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="643"/>
+        <source>Use it anyway</source>
+        <translation>仍然使用</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="643"/>
+        <source>Go back</source>
+        <translation>返回</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="659"/>
+        <source>Sign in to %1</source>
+        <translation>登录到 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="660"/>
+        <source>Which server?</source>
+        <translation>要连接哪台服务器？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="662"/>
+        <source>In Nextcloud you find the address in Files, under the settings at the bottom left. On a NAS, turn on WebDAV first.</source>
+        <translation>在 Nextcloud 中，你可以在「文件」页面左下角的设置里找到 WebDAV 地址；在 NAS 上，请先启用 WebDAV 服务。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="691"/>
+        <source>Lichii can't find rclone</source>
+        <translation>Lichii 找不到 rclone</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="692"/>
+        <source>Install it from rclone.org and add your cloud with “rclone config”. If you have it already, show Lichii where it is.</source>
+        <translation>请从 rclone.org 安装它，并使用 “rclone config” 添加你的云盘。如果已安装，请手动指定 rclone 所在位置。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="694"/>
+        <source>Find it myself</source>
+        <translation>手动查找</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="694"/>
+        <source>Open rclone.org</source>
+        <translation>打开 rclone.org</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="707"/>
+        <source>Where is rclone?</source>
+        <translation>rclone 在哪里？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="729"/>
+        <source>Password of your rclone configuration</source>
+        <translation>rclone 配置密码</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="731"/>
+        <source>Lichii only gives it to rclone.</source>
+        <translation>Lichii 只会将它提供给 rclone。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="743"/>
+        <source>Looking…</source>
+        <translation>正在查找…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="762"/>
+        <source>Lichii can't use rclone</source>
+        <translation>Lichii 无法使用 rclone</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="766"/>
+        <source>rclone has no places yet</source>
+        <translation>rclone 尚未配置任何存储位置</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="767"/>
+        <source>Add your cloud with “rclone config” in a terminal. Then come back here.</source>
+        <translation>请先在终端中运行 “rclone config” 添加你的云盘，然后再回到这里。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="790"/>
+        <source>Place in rclone</source>
+        <translation>rclone 中的存储位置</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="796"/>
+        <source>Folder there, if you want one</source>
+        <translation>目标文件夹（可选）</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="799"/>
+        <source>Where should your saves go?</source>
+        <translation>存档应该存放到哪里？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="800"/>
+        <source>Lichii makes a folder “%1” there.</source>
+        <translation>Lichii 会在那里创建名为“%1”的文件夹。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="802"/>
+        <source>Lichii doesn't change your rclone configuration.</source>
+        <translation>Lichii 不会修改你的 rclone 配置。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="805"/>
+        <source>A folder that you name has to exist. Places such as Amazon S3 need one: the bucket.</source>
+        <translation>填写的文件夹必须已经存在。像 Amazon S3 这类服务必须填写存储桶（bucket）名称。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="817"/>
+        <source>Signing in…</source>
+        <translation>正在登录…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="830"/>
+        <source>That didn't work yet</source>
+        <translation>暂时未能成功</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="874"/>
+        <source>Lichii can't write that file</source>
+        <translation>Lichii 无法写入该文件</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="875"/>
+        <source>Your system can't keep the password</source>
+        <translation>你的系统无法保存密码</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="876"/>
+        <source>Lichii found no keyring that takes it. It can ask you before the first game each time, or keep the password in a file.</source>
+        <translation>Lichii 未找到可用的系统密钥环。它可以每次在启动首个游戏前询问你，或者将密码保存在文件中。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="878"/>
+        <source>Ask me each time</source>
+        <translation>每次询问我</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="878"/>
+        <source>Keep it in a file</source>
+        <translation>保存到文件</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="879"/>
+        <source>In a file, every program that you run can read it.</source>
+        <translation>若保存到文件，你运行的任何程序都能读取该密码。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="913"/>
+        <source>Lichii can't use this place</source>
+        <translation>Lichii 无法使用此位置</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="983"/>
+        <source>%1's saves from %2</source>
+        <comment>Mila's saves from Desktop</comment>
+        <translation>来自 %2 的 %1 的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="990"/>
+        <source>Somebody else's. Keep mine apart.</source>
+        <translation>其他人的存档，与我的分开存放。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="991"/>
+        <source>Whose saves are there?</source>
+        <translation>这里存放的是谁的存档？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="998"/>
+        <source>With the same player, a save continues on both PCs. Where both already have one, Lichii asks which to go on with.</source>
+        <translation>选择同一玩家后，存档会在两台电脑间无缝衔接；如果两边都已有存档，Lichii 会询问要继续使用哪一份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1005"/>
+        <source>The name of this PC</source>
+        <translation>本机名称</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1025"/>
+        <source>Sync the saves of %1 too?</source>
+        <translation>也要同步 %1 的存档吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1026"/>
+        <source>Start syncing your saves?</source>
+        <translation>开始同步你的存档？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1028"/>
+        <source>This PC has no saves yet. They go to %1 after you play.</source>
+        <translation>本机目前还没有存档。游玩并保存后，它们会上传到 %1。</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1029"/>
+        <source>%n save(s), %1 in all, go to %2. So do new ones after you play.</source>
+        <translation><numerusform>共 %n 个存档（总计 %1）将上传到 %2；之后游玩产生的新存档也会自动上传。</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1032"/>
+        <source>Your saves stay on this PC. Lichii never replaces one without a backup.</source>
+        <translation>你的存档仍会保留在本机。Lichii 在替换任何存档前都会先创建备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1033"/>
+        <source>Start</source>
+        <translation>开始</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1035"/>
+        <source>Everyone who can open that folder can read your saves, the name of this PC and of your profile.</source>
+        <translation>任何能打开该文件夹的人都可以读取你的存档、本机名称以及用户配置名称。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1061"/>
+        <source>Starting…</source>
+        <translation>正在启动…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1092"/>
+        <source>Stop syncing on this PC?</source>
+        <translation>要在本机停止同步吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1094"/>
+        <source>The files at the other end stay there, and your other PCs go on. Lichii forgets the password.</source>
+        <translation>远程位置的文件会保持不变，你的其他电脑也将继续同步。Lichii 会清除已保存的密码。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1096"/>
+        <source>The files at the other end stay there, and your other PCs go on.</source>
+        <translation>远程位置的文件会保持不变，你的其他电脑也将继续同步。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1098"/>
+        <source>All your saves and backups stay on this PC.</source>
+        <translation>你所有的存档和备份都会保留在本机。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1105"/>
+        <source>Lichii can't turn it off</source>
+        <translation>Lichii 无法关闭同步</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1127"/>
+        <source>The newer save isn't here</source>
+        <translation>未能获取更新的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1138"/>
+        <source>Nothing is lost. Lichii tries again at the next start.</source>
+        <translation>存档不会丢失。Lichii 会在下次启动时重试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_sync_page.cpp" line="1139"/>
+        <source>Your saves weren't touched.</source>
+        <translation>你的存档未被改动。</translation>
+    </message>
+</context>
+<context>
+    <name>SavesList</name>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="146"/>
+        <source>Playing now</source>
+        <translation>正在游玩</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="147"/>
+        <source>No save, only backups</source>
+        <translation>无当前存档，仅有备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="148"/>
+        <source>Played %1</source>
+        <translation>上次游玩：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="149"/>
+        <source>Saved %1</source>
+        <translation>保存于 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="151"/>
+        <source>Shared by all profiles</source>
+        <translation>所有用户配置共享</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="157"/>
+        <source>The save can't be read</source>
+        <translation>无法读取此存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="161"/>
+        <source>The backups are damaged</source>
+        <translation>备份已损坏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="162"/>
+        <source>No backup yet</source>
+        <translation>尚无备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="170"/>
+        <source>Last backup</source>
+        <translation>上次备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="313"/>
+        <source>Size</source>
+        <translation>大小</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="371"/>
+        <source>Search</source>
+        <translation>搜索</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="399"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="580"/>
+        <source>Today, %1</source>
+        <translation>今天 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="583"/>
+        <source>Yesterday, %1</source>
+        <translation>昨天 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="588"/>
+        <source>%1, %2</source>
+        <comment>a day, a time</comment>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="595"/>
+        <source>today, %1</source>
+        <translation>今天 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="596"/>
+        <source>yesterday, %1</source>
+        <translation>昨天 %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="628"/>
+        <source>Search games</source>
+        <translation>搜索游戏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="634"/>
+        <source>Profile</source>
+        <translation>用户配置</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="641"/>
+        <source>Sort by</source>
+        <translation>排序方式</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="642"/>
+        <source>Last played</source>
+        <translation>最近游玩</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="642"/>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="648"/>
+        <source>Back up all</source>
+        <translation>全部备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="651"/>
+        <source>Bring a save in</source>
+        <translation>导入存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="663"/>
+        <source>Saves</source>
+        <translation>存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="665"/>
+        <source>Restore</source>
+        <translation>恢复</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="666"/>
+        <source>Backup</source>
+        <translation>备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="771"/>
+        <source>Choose the folder</source>
+        <translation>选择文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="775"/>
+        <source>The save folder is gone</source>
+        <translation>存档文件夹不见了</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="776"/>
+        <source>%1 can't be found. Is a drive unplugged?</source>
+        <translation>找不到 %1。请检查对应磁盘是否已断开连接。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="782"/>
+        <source>Choose another folder</source>
+        <translation>选择其他文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="785"/>
+        <source>The backup folder is gone</source>
+        <translation>备份文件夹不见了</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="786"/>
+        <source>%1 can't be found. Is a drive unplugged? Until it is back, Lichii makes no backups.</source>
+        <translation>找不到 %1。请检查对应磁盘是否已断开连接。在它恢复前，Lichii 不会创建备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="848"/>
+        <source>No games found</source>
+        <translation>未找到匹配的游戏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="848"/>
+        <source>Reading your saves…</source>
+        <translation>正在读取你的存档…</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="854"/>
+        <source>%n game(s), %1</source>
+        <translation><numerusform>%n 款游戏，%1</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="889"/>
+        <source>No saves yet</source>
+        <translation>暂无存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="899"/>
+        <source>Play a game and save in it. Its save shows up here, and Lichii keeps earlier versions for you.</source>
+        <translation>游玩游戏并在游戏内存档后，存档就会显示在这里，Lichii 也会为你保留历史版本。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="904"/>
+        <source>Look for them</source>
+        <translation>查找存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="907"/>
+        <source>Did you have saves before?</source>
+        <translation>你之前已经有存档了吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="908"/>
+        <source>They may be under another profile or in another folder. This is the list of %1, from the folder %2.</source>
+        <translation>它们可能位于另一个用户配置或其他文件夹中。当前显示的是用户配置「%1」在文件夹 %2 中的列表。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="937"/>
+        <source>Backing up…</source>
+        <translation>正在备份…</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="964"/>
+        <source>%n save(s) couldn't be backed up.</source>
+        <translation><numerusform>有 %n 个存档未能备份。</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="970"/>
+        <source>%n save(s) backed up.</source>
+        <translation><numerusform>已备份 %n 个存档。</numerusform></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="973"/>
+        <source>%n already had a backup.</source>
+        <translation><numerusform>其中 %n 个已有最新备份。</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="976"/>
+        <source>The game you are playing is backed up when you stop.</source>
+        <translation>正在游玩的游戏会在停止后自动备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1023"/>
+        <source>From a modified Switch, as a backup that JKSV or Checkpoint made. Choose the SD card to see all of them, or one backup. If JKSV uploads to your own server, Lichii can get them there.</source>
+        <translation>从已改装的 Switch 导入由 JKSV 或 Checkpoint 创建的备份。选择 SD 卡可查看全部备份，也可直接选择单个备份。如果 JKSV 已将备份上传到你的服务器，Lichii 也可从那里获取。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1026"/>
+        <source>Nothing changes until you have seen what gets replaced.</source>
+        <translation>在你确认将被替换的内容前，不会更改任何文件。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1027"/>
+        <source>SD card or folder</source>
+        <translation>SD 卡或文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1027"/>
+        <source>ZIP file</source>
+        <translation>ZIP 文件</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1027"/>
+        <source>Server</source>
+        <translation>服务器</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1037"/>
+        <source>Choose the SD card or the folder of a backup</source>
+        <translation>选择 SD 卡或备份所在文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1039"/>
+        <source>Choose a backup</source>
+        <translation>选择一份备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1040"/>
+        <source>ZIP files (*.zip)</source>
+        <translation>ZIP 文件 (*.zip)</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1047"/>
+        <source>Looking for saves…</source>
+        <translation>正在查找存档…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1053"/>
+        <source>No saves there</source>
+        <translation>此处没有存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1054"/>
+        <source>%1 has no backups from JKSV or Checkpoint.</source>
+        <translation>%1 中没有来自 JKSV 或 Checkpoint 的备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1056"/>
+        <source>Choose again</source>
+        <translation>重新选择</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1069"/>
+        <source>Shared by all users</source>
+        <translation>所有用户共享</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1080"/>
+        <source>Which save do you want?</source>
+        <translation>你想导入哪份存档？</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="1081"/>
+        <source>%n backup(s), the newest first.</source>
+        <translation><numerusform>共 %n 个备份，按最新优先排序。</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1097"/>
+        <source>Where does JKSV upload to?</source>
+        <translation>JKSV 上传到了哪里？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1098"/>
+        <source>Use the address, the name and the password that JKSV has in webdav.json on the SD card. The folder after “basepath” belongs at the end of the address.</source>
+        <translation>请使用 SD 卡上 webdav.json 中为 JKSV 配置的地址、用户名和密码。“basepath”后面的文件夹路径需拼在地址末尾。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1108"/>
+        <source>Lichii can't get the backups</source>
+        <translation>Lichii 无法获取这些备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1111"/>
+        <source>None of your saves changed.</source>
+        <translation>你的存档均未被更改。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1112"/>
+        <source>Try again</source>
+        <translation>重试</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1164"/>
+        <source>Not in your library</source>
+        <translation>不在你的游戏库中</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1178"/>
+        <source>Which game do you want the save of?</source>
+        <translation>你想获取哪款游戏的存档？</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="1179"/>
+        <source>%n game(s) on the server.</source>
+        <translation><numerusform>服务器上有 %n 款游戏。</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1193"/>
+        <source>Lichii found no backups from JKSV in this folder on the server.</source>
+        <translation>Lichii 在服务器的此文件夹中未找到来自 JKSV 的备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1226"/>
+        <source>Uploaded %1</source>
+        <translation>上传于 %1</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../../src/lichii/saves_page.cpp" line="1237"/>
+        <source>%n backup(s) of %1, the newest first.</source>
+        <translation><numerusform>《%1》共有 %n 个备份，按最新优先排序。</numerusform></translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1264"/>
+        <source>Getting the backup…</source>
+        <translation>正在下载备份…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1294"/>
+        <source>Reading the backup…</source>
+        <translation>正在读取备份…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1300"/>
+        <source>Lichii can't use this backup</source>
+        <translation>Lichii 无法使用此备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1302"/>
+        <source>It is damaged or has a password. Copy it from the card again, or choose another backup.</source>
+        <translation>该文件可能已损坏或带有密码。请从存储卡重新复制，或选择其他备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1331"/>
+        <source>Add the game first</source>
+        <translation>请先添加游戏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1332"/>
+        <source>This backup doesn't say which game it is from, and your library has no games to choose from.</source>
+        <translation>此备份未标明所属游戏，且你的游戏库中目前没有可供选择的游戏。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1334"/>
+        <source>OK</source>
+        <translation>确定</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1350"/>
+        <source>%1 · Has the name of the folder on the card</source>
+        <translation>%1 · 与存储卡上的文件夹同名</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1356"/>
+        <source>Which game is this save from?</source>
+        <translation>这份存档属于哪款游戏？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1357"/>
+        <source>“%1” doesn't say. With the wrong game, the save doesn't work.</source>
+        <translation>“%1”未标明所属游戏。如果选错游戏，存档将无法正常工作。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1371"/>
+        <source>Was this the save of one user?</source>
+        <translation>这是单个用户的存档吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1372"/>
+        <source>The backup doesn't say. Most games have a save for each user. JKSV shows the ones that all users share under Device.</source>
+        <translation>此备份未标明归属类型。大多数游戏会为每位用户单独保存存档；JKSV 会将所有用户共享的存档显示在 Device（设备）下。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1374"/>
+        <source>One user</source>
+        <translation>单个用户</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1374"/>
+        <source>All users</source>
+        <translation>所有用户共享</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1413"/>
+        <source>Has a save from %1</source>
+        <translation>已有存档（%1）</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1414"/>
+        <source>No save yet</source>
+        <translation>尚无存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1418"/>
+        <source>Which profile gets the save?</source>
+        <translation>要将此存档导入哪个用户配置？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1419"/>
+        <source>The other profiles keep their own.</source>
+        <translation>其他用户配置的存档将保持不变。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1439"/>
+        <source>This game isn't in your library. The save waits until you add it.</source>
+        <translation>此游戏不在你的游戏库中。存档会先保存在这里，等你添加游戏后即可使用。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1442"/>
+        <source>Moving Switch 2 saves is experimental. The game may not accept it.</source>
+        <translation>迁移 Switch 2 存档仍处于实验阶段，游戏可能无法识别。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1445"/>
+        <source>Lichii can't look inside a save, so it can't say how far you were. If this is the wrong one, restore the backup it makes now.</source>
+        <translation>Lichii 无法查看存档内部内容，因此无法判断具体进度。如果导入错了，可以恢复刚刚自动创建的备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1447"/>
+        <source>Lichii can't look inside a save, so it can't say how far you were.</source>
+        <translation>Lichii 无法查看存档内部内容，因此无法判断具体进度。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1448"/>
+        <source>Comes in</source>
+        <translation>将导入的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1455"/>
+        <source>From a folder or ZIP</source>
+        <translation>来自文件夹或 ZIP</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1456"/>
+        <source>Made by %1</source>
+        <translation>由 %1 创建</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1461"/>
+        <source>Replace this save?</source>
+        <translation>要替换此存档吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1461"/>
+        <source>Bring this save in?</source>
+        <translation>要导入此存档吗？</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1463"/>
+        <source>Replace my save</source>
+        <translation>替换我的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1463"/>
+        <source>Bring it in</source>
+        <translation>导入存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1475"/>
+        <source>Bringing it in…</source>
+        <translation>正在导入…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1491"/>
+        <source>That didn't work</source>
+        <translation>操作未能完成</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1494"/>
+        <source>Nothing is lost. Lichii tries again at the next start.</source>
+        <translation>存档不会丢失。Lichii 会在下次启动时重试。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1496"/>
+        <source>Your save wasn't touched.</source>
+        <translation>你的存档未被改动。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1507"/>
+        <source>Start the game and look at your progress.</source>
+        <translation>启动游戏即可查看你的进度。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1508"/>
+        <source>Done</source>
+        <translation>完成</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1512"/>
+        <source>The save you had is in its list as “%1”.</source>
+        <translation>你原来的存档已保留在列表中，名称为“%1”。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1513"/>
+        <source>Show the list</source>
+        <translation>查看列表</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="1517"/>
+        <source>The save is in Lichii</source>
+        <translation>存档已导入 Lichii</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2655"/>
+        <source>Look again</source>
+        <translation>重新查找</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2656"/>
+        <source>Play anyway</source>
+        <translation>仍然游玩</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2657"/>
+        <source>Without it the game doesn't have your progress. If you play anyway, Lichii uses the default save folder.</source>
+        <translation>没有该文件夹，游戏将无法读取你的进度。如果仍然游玩，Lichii 会使用默认存档文件夹。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2677"/>
+        <source>Lichii can't remember this folder</source>
+        <translation>Lichii 无法记住此文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/saves_page.cpp" line="2678"/>
+        <source>%1 can't be written. Lichii uses the folder until you close it, and then you have to choose it again.</source>
+        <translation>无法写入 %1。本次运行期间 Lichii 会使用此文件夹，但关闭后需要重新选择。</translation>
+    </message>
+</context>
+<context>
+    <name>SettingsTransferDialog</name>
+    <message>
+        <location filename="../../src/lichii/settings_transfer_dialog.cpp" line="241"/>
+        <source>Save backup folder</source>
+        <translation>存档备份文件夹</translation>
+    </message>
+</context>
+<context>
+    <name>SaveRecoveryDialog</name>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="153"/>
+        <source>Open backup folder</source>
+        <translation>打开备份文件夹</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="169"/>
+        <source>%1 (%2)</source>
+        <translation>%1（%2）</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="191"/>
+        <source>Review save conflicts</source>
+        <translation>检查存档冲突</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="191"/>
+        <source>Review save merge</source>
+        <translation>检查存档合并</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="194"/>
+        <source>Destination: %1</source>
+        <translation>目标位置：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="196"/>
+        <source>Games without a save in this profile: %1 of %2. Their saves will be moved to this profile.</source>
+        <translation>此用户配置中尚无存档的游戏：%1/%2。它们的存档将被移动到此用户配置。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="202"/>
+        <source>For the games below, the profile's save stays in use and the unlinked save goes to the backup only. To play from the unlinked saves instead, cancel and choose "Restore as a user".</source>
+        <translation>以下游戏将继续使用当前用户配置中的存档，未关联的存档仅会存入备份。如果你想改为使用未关联的存档游玩，请取消并选择“恢复为新用户”。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="209"/>
+        <source>Game</source>
+        <translation>游戏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="209"/>
+        <source>Profile save · kept</source>
+        <translation>用户配置存档 · 保留</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="209"/>
+        <source>Unlinked save · backed up</source>
+        <translation>未关联存档 · 已备份</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="224"/>
+        <source>Lichii will verify a backup of the entire folder before making changes.</source>
+        <translation>在进行任何更改前，Lichii 会先为整个文件夹创建并校验备份。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="226"/>
+        <source>Merge saves</source>
+        <translation>合并存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="265"/>
+        <source>%1 · %2 overlapping</source>
+        <translation>%1 · %2 个重叠</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="273"/>
+        <source>Cannot merge save data</source>
+        <translation>无法合并存档数据</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="274"/>
+        <source>No profile is available for this merge. The save folder has not changed.
+%1</source>
+        <translation>没有可用于此次合并的用户配置。存档文件夹未发生更改。
+%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="279"/>
+        <source>%1 · recommended</source>
+        <translation>%1 · 推荐</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="283"/>
+        <source>Choose a profile</source>
+        <translation>选择用户配置</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="283"/>
+        <source>Move the selected folder's saves into:</source>
+        <translation>将所选文件夹的存档移动到：</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="320"/>
+        <source>Cannot restore as a user</source>
+        <translation>无法恢复为新用户</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="321"/>
+        <source>Lichii cannot read every save in place for this user. Try merging into an existing profile or backing up the folder instead.</source>
+        <translation>Lichii 无法就地读取该用户的全部存档。请尝试合并到现有用户配置，或改为备份该文件夹。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="328"/>
+        <source>Restore as a user</source>
+        <translation>恢复为新用户</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="329"/>
+        <source>Name the new user for these saves. The save files will stay where they are.</source>
+        <translation>请为这些存档创建的新用户命名。存档文件将保留在原位。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="330"/>
+        <source>Recovered saves</source>
+        <translation>已恢复的存档</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="339"/>
+        <source>Enter a shorter, non-empty user name.</source>
+        <translation>请输入一个更短且非空的用户名。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="346"/>
+        <source>Lichii could not register the user. The save folder has not changed.</source>
+        <translation>Lichii 无法注册该用户。存档文件夹未发生更改。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="350"/>
+        <source>Save data restored</source>
+        <translation>存档数据已恢复</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="351"/>
+        <source>Select "%1" in your profile settings to use these saves. The save files stayed where they were.</source>
+        <translation>请在用户配置设置中选择“%1”以使用这些存档。存档文件仍保留在原位。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="371"/>
+        <source>Copying and verifying save data…</source>
+        <translation>正在复制并校验存档数据…</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="372"/>
+        <source>Recover save data</source>
+        <translation>恢复存档数据</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="396"/>
+        <source>Could not recover save data</source>
+        <translation>无法恢复存档数据</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="397"/>
+        <source>The original save folder was left in place.
+
+%1</source>
+        <translation>原始存档文件夹已保留在原位。
+
+%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="409"/>
+        <source>Game saves moved to the selected profile: %1. Existing saves were kept.
+
+Full backup:
+%2</source>
+        <translation>已移动到所选用户配置的游戏存档数：%1。原有存档均已保留。
+
+完整备份位置：
+%2</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="413"/>
+        <source>The folder is no longer shown as unlinked. Your save data is in this verified backup:
+%1</source>
+        <translation>该文件夹将不再显示为未关联状态。你的存档数据已保存在此经校验的备份中：
+%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="421"/>
+        <source>
+
+The original may have changed during recovery. It may contain newer progress than the backup or the merged saves.</source>
+        <translation>
+
+原始文件夹在恢复期间可能发生了变化，其中可能包含比备份或合并后的存档更新的进度。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="424"/>
+        <source>
+
+Original folder, kept separately for safety:
+%1</source>
+        <translation>
+
+为确保安全而单独保留的原始文件夹：
+%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="426"/>
+        <source>Save recovery complete</source>
+        <translation>存档恢复完成</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="443"/>
+        <source>Some saves aren't linked to a user</source>
+        <translation>部分存档未关联到任何用户</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="447"/>
+        <source>Lichii found save folders that belong to none of your users. They may hold your game progress, so don't delete them. It's safe to leave them where they are, but games can't find the saves in them.
+
+Nothing changes until you choose an action below. Close any other emulator that uses this folder first.</source>
+        <translation>Lichii 发现了不属于当前任何用户的存档文件夹。其中可能保存着你的游戏进度，请勿删除。将它们留在原位是安全的，但游戏无法找到里面的存档。
+
+在你选择下方操作之前，不会更改任何文件。请先关闭其他正在使用此文件夹的模拟器。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="452"/>
+        <source>Save folder / game</source>
+        <translation>存档文件夹 / 游戏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="452"/>
+        <source>Last modified</source>
+        <translation>修改时间</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="467"/>
+        <source>%1 · Games: %2</source>
+        <translation>%1 · 游戏：%2</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="478"/>
+        <source>Unavailable</source>
+        <translation>不可用</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="489"/>
+        <source>"Restore as a user" gives these saves their own user and moves nothing. "Merge into a profile" adds them to a user you already have and never replaces a save there. Merging and backing up both keep a full copy of the folder.</source>
+        <translation>“恢复为新用户”会为这些存档创建专属用户且不移动任何文件。“合并到用户配置”会将它们添加到已有用户中，且绝不会覆盖原有存档。合并与备份均会保留该文件夹的完整副本。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="495"/>
+        <source>Merge into a profile</source>
+        <translation>合并到用户配置</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="496"/>
+        <source>Back up and hide</source>
+        <translation>备份并隐藏</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="497"/>
+        <source>Not now</source>
+        <translation>暂不处理</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="522"/>
+        <source>Folder: %1</source>
+        <translation>文件夹：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="525"/>
+        <source>
+Lichii could not read this folder: %1</source>
+        <translation>
+Lichii 无法读取此文件夹：%1</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="531"/>
+        <source>
+This platform cannot safely move save folders. You can still restore supported folders as a user.</source>
+        <translation>
+当前平台无法安全移动存档文件夹。你仍可将支持的文件夹恢复为新用户。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="534"/>
+        <source>
+No space for another user. You can still merge or back up these saves.</source>
+        <translation>
+用户数量已满，无法新建用户。你仍可合并或备份这些存档。</translation>
+    </message>
+    <message>
+        <location filename="../../src/lichii/save_recovery_dialog.cpp" line="582"/>
+        <source>Move this folder out of the active saves after Lichii has verified a copy in its save-recovery folder?</source>
+        <translation>在 Lichii 于存档恢复目录中校验完副本后，将此文件夹移出活动存档目录吗？</translation>
     </message>
 </context>
 </TS>
