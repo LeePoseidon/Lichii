@@ -376,9 +376,12 @@ public:
             break;
         }
         case SDL_SENSOR_GYRO: {
-            motion.gyro_x = event.data[0] / (f32(std::numbers::pi_v<float>) * 2);
-            motion.gyro_y = -event.data[2] / (f32(std::numbers::pi_v<float>) * 2);
-            motion.gyro_z = event.data[1] / (f32(std::numbers::pi_v<float>) * 2);
+            // Compensate for Beitong and similar Switch Pro clones whose IMU reports
+            // roughly 2x angular velocity under Nintendo's default gyro scale.
+            constexpr f32 gyro_gain = 0.5f;
+            motion.gyro_x = gyro_gain * event.data[0] / (f32(std::numbers::pi_v<float>) * 2);
+            motion.gyro_y = -gyro_gain * event.data[2] / (f32(std::numbers::pi_v<float>) * 2);
+            motion.gyro_z = gyro_gain * event.data[1] / (f32(std::numbers::pi_v<float>) * 2);
             break;
         }
         }
